@@ -1,0 +1,36 @@
+name: collect-vacancies
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # every day at 05:00 UTC (06:00-07:00 in Milan)
+  workflow_dispatch: {}    # lets you press "Run workflow" manually
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependency
+        run: pip install requests
+
+      - name: Collect vacancies
+        run: python collect.py
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+
+      - name: Commit updated feed
+        run: |
+          git config user.name "job-feed-bot"
+          git config user.email "job-feed-bot@users.noreply.github.com"
+          git add data
+          git commit -m "update feed $(date -u +%F)" || echo "no changes"
+          git push
