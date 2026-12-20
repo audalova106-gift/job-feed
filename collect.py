@@ -129,6 +129,9 @@ def collect_adzuna(cfg, errors):
         if not (force or tier_due(tier)):
             continue
         days_old = tier.get("max_days_old", int(tier.get("every_days", 1)) + 2)
+        override = os.environ.get("ADZUNA_DAYS", "").strip()
+        if override.isdigit() and int(override) > 0:
+            days_old = int(override)
         for country in tier["countries"]:
             for s in tier["searches"]:
                 if failures >= 5:
@@ -166,6 +169,7 @@ def collect_adzuna(cfg, errors):
                         "url": j.get("redirect_url", ""),
                         "posted": (j.get("created") or "")[:10],
                         "source": "Adzuna",
+                        "matched": [label],
                     })
                 time.sleep(a.get("pause_seconds", 3))
     return out
@@ -313,19 +317,42 @@ def run(cfg, seen, previous_feed):
             errors.append(f"{fn.__name__}: {e}")
 
     cap = cfg.get("max_new_per_run", 150)
-    new_items, stats = [], {}
-    rejected = {}
+    stats, rejected, relevant, label_keys = {}, {}, [], {}
     for it in raw:
         stats[it["source"]] = stats.get(it["source"], 0) + 1
         if not title_ok(it["title"], cfg):
             rejected.setdefault(it["source"], []).append(it["title"])
             continue
         key = norm(it["company"]) + "|" + norm(it["title"])
+        relevant.append((it, key))
+        for lab in it.get("matched", []):
+            label_keys.setdefault(lab, set()).add(key)
+
+    # which searches found which vacancy (same company + same title = same vacancy)
+    matched_by_key = {}
+    for lab, keys in label_keys.items():
+        for k in keys:
+            matched_by_key.setdefault(k, set()).add(lab)
+    overlap = {"searches": {}, "unique_vacancies": len(matched_by_key),
+               "found_by_one_search": sum(1 for v in matched_by_key.values() if len(v) == 1),
+               "found_by_2plus_searches": sum(1 for v in matched_by_key.values() if len(v) > 1)}
+    for lab, keys in label_keys.items():
+        only = sum(1 for k in keys if len(matched_by_key[k]) == 1)
+        overlap["searches"][lab] = {"total": len(keys), "only_this_search": only,
+                                    "shared_with_others": len(keys) - only}
+    run.last_overlap = overlap
+
+    new_items = []
+    for it, key in relevant:
         if it["id"] in seen["ids"] or key in seen["keys"]:
             continue
         if len(new_items) >= cap:
             break  # not marked as seen, so it is picked up on the next run
         it["first_seen"] = TODAY
+        if key in matched_by_key:
+            it["matched"] = sorted(matched_by_key[key])
+        else:
+            it.pop("matched", None)
         seen["ids"][it["id"]] = TODAY
         seen["keys"][key] = TODAY
         new_items.append(it)
@@ -360,8 +387,12 @@ def main():
     feed, seen = run(cfg, seen, previous_feed)
     rejected = getattr(run, "last_rejected", {})
     feed.pop("_rejected_by_title", None)
-    save_json(FEED_PATH, feed)
-    save_json(SEEN_PATH, seen)
+    dry = os.environ.get("DRY_RUN") == "1"
+    if dry:
+        print("DRY RUN: nothing is saved, the feed is not changed")
+    else:
+        save_json(FEED_PATH, feed)
+        save_json(SEEN_PATH, seen)
     print(f"new today: {feed['new_today']} | in feed: {len(feed['items'])} | errors: {len(feed['errors'])}")
     print("found by source:", feed["raw_found_by_source"])
     counts = getattr(collect_adzuna, "counts", [])
@@ -369,6 +400,14 @@ def main():
         print("adzuna results per search (country | search | n):")
         for c in counts:
             print(f"     {c[0]} | {c[1]} | {c[2]}")
+    ov = getattr(run, "last_overlap", None)
+    if ov and ov["searches"]:
+        print(f"OVERLAP between searches (after title filter): {ov['unique_vacancies']} distinct vacancies; "
+              f"{ov['found_by_one_search']} found by one search only, "
+              f"{ov['found_by_2plus_searches']} found by 2 or more")
+        print("     search | total | only this search | also found by others")
+        for lab, v in sorted(ov["searches"].items(), key=lambda x: -x[1]["total"]):
+            print(f"     {lab} | {v['total']} | {v['only_this_search']} | {v['shared_with_others']}")
     for src, titles in rejected.items():
         print(f"rejected by title filter - {src}: {len(titles)}; examples:")
         for t in titles[:8]:
