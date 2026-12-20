@@ -3,7 +3,16 @@ name: collect-vacancies
 on:
   schedule:
     - cron: "0 5 * * *"   # every day at 05:00 UTC (06:00-07:00 in Milan)
-  workflow_dispatch: {}    # lets you press "Run workflow" manually
+  workflow_dispatch:       # lets you press "Run workflow" manually
+    inputs:
+      days:
+        description: "Look-back days for Adzuna (leave empty for normal; 30 = one-month test)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Dry run: show the results in the log, change nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,6 +37,8 @@ jobs:
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           # manual runs ("Run workflow") search every country; daily runs rotate them
           FORCE_ALL_TIERS: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          ADZUNA_DAYS: ${{ github.event.inputs.days }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
 
       - name: Commit updated feed
         run: |
