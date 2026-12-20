@@ -99,6 +99,21 @@ def save_json(path, data):
 
 # ---------- sources ----------
 
+def adzuna_params(search):
+    """Map one search definition to Adzuna's keyword parameters."""
+    p = {}
+    for src, dst in (("phrase", "what_phrase"), ("or", "what_or"),
+                     ("and", "what_and"), ("what", "what")):
+        if search.get(src):
+            p[dst] = search[src]
+    return p
+
+
+def tier_due(tier):
+    n = max(1, int(tier.get("every_days", 1)))
+    return dt.date.today().toordinal() % n == int(tier.get("offset", 0))
+
+
 def collect_adzuna(cfg, errors):
     app_id = os.environ.get("ADZUNA_APP_ID")
     app_key = os.environ.get("ADZUNA_APP_KEY")
@@ -106,45 +121,53 @@ def collect_adzuna(cfg, errors):
         errors.append("adzuna: ADZUNA_APP_ID / ADZUNA_APP_KEY not set")
         return []
     a = cfg["adzuna"]
+    force = os.environ.get("FORCE_ALL_TIERS") == "1"
     out = []
-    consecutive_failures = 0
-    for country in a["countries"]:
-        queries = a["queries"].get(country, a["queries"]["default"])
-        for q in queries:
-            if consecutive_failures >= 5:
-                errors.append("adzuna: stopped early after 5 failures in a row (rate limit or outage); "
-                              "remaining queries skipped, they will be tried again tomorrow")
-                return out
-            url = f"https://api.adzuna.com/v1/api/jobs/{country}/search/1"
-            params = {
-                "app_id": app_id,
-                "app_key": app_key,
-                "what": q,
-                "max_days_old": a.get("max_days_old", 3),
-                "results_per_page": a.get("results_per_page", 50),
-                "sort_by": "date",
-            }
-            try:
-                r = request_with_retry("GET", url, params=params, headers=UA, timeout=30)
-                results = r.json().get("results", [])
-                consecutive_failures = 0
-            except Exception as e:  # noqa: BLE001
-                consecutive_failures += 1
-                errors.append(f"adzuna {country} '{q}': {str(e)[:120]}")
+    counts = collect_adzuna.counts = []
+    failures = 0
+    for tier in a["tiers"]:
+        if not (force or tier_due(tier)):
+            continue
+        days_old = tier.get("max_days_old", int(tier.get("every_days", 1)) + 2)
+        for country in tier["countries"]:
+            for s in tier["searches"]:
+                if failures >= 5:
+                    errors.append("adzuna: stopped early after 5 failures in a row (rate limit or "
+                                  "outage); remaining searches skipped until the next run")
+                    return out
+                url = f"https://api.adzuna.com/v1/api/jobs/{country}/search/1"
+                params = {
+                    "app_id": app_id,
+                    "app_key": app_key,
+                    "max_days_old": days_old,
+                    "results_per_page": a.get("results_per_page", 50),
+                    "sort_by": "date",
+                    **adzuna_params(s),
+                }
+                label = s.get("label") or s.get("phrase") or s.get("what") or "?"
+                try:
+                    r = request_with_retry("GET", url, params=params, headers=UA, timeout=30)
+                    results = r.json().get("results", [])
+                    failures = 0
+                    counts.append((country, label, len(results)))
+                except Exception as e:  # noqa: BLE001
+                    failures += 1
+                    counts.append((country, label, "ERR"))
+                    errors.append(f"adzuna {country} '{label}': {str(e)[:120]}")
+                    time.sleep(a.get("pause_seconds", 3))
+                    continue
+                for j in results:
+                    out.append({
+                        "id": f"adzuna:{j.get('id')}",
+                        "title": clean(j.get("title")),
+                        "company": clean((j.get("company") or {}).get("display_name")),
+                        "location": clean((j.get("location") or {}).get("display_name")),
+                        "country": country.upper(),
+                        "url": j.get("redirect_url", ""),
+                        "posted": (j.get("created") or "")[:10],
+                        "source": "Adzuna",
+                    })
                 time.sleep(a.get("pause_seconds", 3))
-                continue
-            for j in results:
-                out.append({
-                    "id": f"adzuna:{j.get('id')}",
-                    "title": clean(j.get("title")),
-                    "company": clean((j.get("company") or {}).get("display_name")),
-                    "location": clean((j.get("location") or {}).get("display_name")),
-                    "country": country.upper(),
-                    "url": j.get("redirect_url", ""),
-                    "posted": (j.get("created") or "")[:10],
-                    "source": "Adzuna",
-                })
-            time.sleep(a.get("pause_seconds", 1))
     return out
 
 
@@ -341,6 +364,11 @@ def main():
     save_json(SEEN_PATH, seen)
     print(f"new today: {feed['new_today']} | in feed: {len(feed['items'])} | errors: {len(feed['errors'])}")
     print("found by source:", feed["raw_found_by_source"])
+    counts = getattr(collect_adzuna, "counts", [])
+    if counts:
+        print("adzuna results per search (country | search | n):")
+        for c in counts:
+            print(f"     {c[0]} | {c[1]} | {c[2]}")
     for src, titles in rejected.items():
         print(f"rejected by title filter - {src}: {len(titles)}; examples:")
         for t in titles[:8]:
