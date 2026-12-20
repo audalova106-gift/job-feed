@@ -47,7 +47,19 @@
     "ricerca",
     "sviluppo",
     "cellul",
-    "drug"
+    "drug",
+    "phd",
+    "doctoral",
+    "promovendus",
+    "dottorato",
+    "assegno",
+    "borsa di",
+    "research assistant",
+    "research fellow",
+    "research associate",
+    "wetenschappelijk",
+    "onderzoeker",
+    "fellowship"
   ],
   "title_exclude": [
     "sales",
@@ -88,7 +100,15 @@
     "nursing",
     "pharmacy",
     "retail",
-    "recruit"
+    "recruit",
+    "postdoc",
+    "post-doc",
+    "postdoctoral",
+    "professor",
+    "hoogleraar",
+    "lecturer",
+    "docent",
+    "tenure"
   ],
   "location_allow": [
     "italy",
@@ -268,6 +288,16 @@
           {
             "label": "it sviluppo clinico",
             "phrase": "sviluppo clinico"
+          },
+          {
+            "label": "assegno/borsa + cardio (IT)",
+            "phrase": "assegno di ricerca",
+            "or": "cardio cardiaco cardiovascolare staminali"
+          },
+          {
+            "label": "dottorato + cardio (IT)",
+            "phrase": "dottorato",
+            "or": "cardio cardiaco cardiovascolare staminali"
           }
         ]
       },
@@ -359,6 +389,16 @@
           {
             "label": "extra: medical science liaison",
             "phrase": "medical science liaison"
+          },
+          {
+            "label": "PhD + cardio (NL)",
+            "phrase": "PhD position",
+            "or": "cardio cardiac cardiovascular cardiology heart stem"
+          },
+          {
+            "label": "PhD + cell therapy (NL)",
+            "phrase": "PhD",
+            "or": "cell therapy stem iPSC vesicles"
           }
         ]
       },
@@ -414,6 +454,11 @@
           {
             "label": "extra: medical science liaison",
             "phrase": "medical science liaison"
+          },
+          {
+            "label": "PhD + cardio (EU)",
+            "phrase": "PhD position",
+            "or": "cardio cardiac cardiovascular cardiology heart stem"
           }
         ]
       },
