@@ -31,7 +31,23 @@
     "научн",
     "исследоват",
     "фармаконадзор",
-    "врач"
+    "врач",
+    "ipsc",
+    "organoid",
+    "cardio",
+    "cardiac",
+    "stem",
+    "vesicle",
+    "exosome",
+    "development",
+    "r&d",
+    "regenerative",
+    "researcher",
+    "cell therapy",
+    "ricerca",
+    "sviluppo",
+    "cellul",
+    "drug"
   ],
   "title_exclude": [
     "sales",
@@ -149,55 +165,307 @@
     "athens"
   ],
   "adzuna": {
-    "countries": [
-      "it",
-      "nl",
-      "sg",
-      "de",
-      "fr",
-      "at",
-      "be",
-      "ch",
-      "es",
-      "pl",
-      "gb"
-    ],
-    "queries": {
-      "it": [
-        "medical science liaison",
-        "medical advisor",
-        "clinical scientist",
-        "biomarker scientist",
-        "translational scientist",
-        "drug safety physician",
-        "medical information",
-        "clinical research physician",
-        "medico farmacovigilanza"
-      ],
-      "nl": [
-        "medical science liaison",
-        "medical advisor",
-        "clinical scientist",
-        "biomarker scientist",
-        "translational scientist",
-        "drug safety physician"
-      ],
-      "sg": [
-        "medical science liaison",
-        "medical advisor",
-        "clinical scientist",
-        "biomarker scientist",
-        "translational scientist"
-      ],
-      "default": [
-        "medical science liaison",
-        "medical advisor",
-        "translational scientist"
-      ]
-    },
-    "max_days_old": 3,
     "results_per_page": 50,
-    "pause_seconds": 3
+    "pause_seconds": 3,
+    "tiers": [
+      {
+        "name": "Italy",
+        "countries": [
+          "it"
+        ],
+        "every_days": 1,
+        "searches": [
+          {
+            "label": "set1 iPSC",
+            "phrase": "iPSC"
+          },
+          {
+            "label": "set1 cardiac organoid",
+            "phrase": "cardiac organoid"
+          },
+          {
+            "label": "set1 cardiomyocyte",
+            "phrase": "cardiomyocyte"
+          },
+          {
+            "label": "set1 cardiac disease modelling",
+            "phrase": "cardiac disease modelling"
+          },
+          {
+            "label": "set2 cell therapy + scientist",
+            "phrase": "cell therapy",
+            "or": "scientist researcher"
+          },
+          {
+            "label": "set2 extracellular vesicles + scientist",
+            "phrase": "extracellular vesicles",
+            "or": "scientist researcher"
+          },
+          {
+            "label": "set2/9 stem cell",
+            "phrase": "stem cell"
+          },
+          {
+            "label": "set3 translational research + cardio",
+            "phrase": "translational research",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set3 translational medicine + cardio",
+            "phrase": "translational medicine",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set4 medical affairs",
+            "phrase": "medical affairs"
+          },
+          {
+            "label": "set4 medical advisor",
+            "phrase": "medical advisor"
+          },
+          {
+            "label": "set4 clinical research physician",
+            "phrase": "clinical research physician"
+          },
+          {
+            "label": "set4/7 medical monitor",
+            "phrase": "medical monitor"
+          },
+          {
+            "label": "set5 clinical development",
+            "phrase": "clinical development"
+          },
+          {
+            "label": "set5 drug development",
+            "phrase": "drug development"
+          },
+          {
+            "label": "set5 R&D (pharma/biotech)",
+            "phrase": "R&D",
+            "or": "pharmaceutical biotech pharma clinical"
+          },
+          {
+            "label": "set7 clinical scientist + cardio",
+            "phrase": "clinical scientist",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set9 cardiovascular research",
+            "phrase": "cardiovascular research"
+          },
+          {
+            "label": "extra: medical science liaison",
+            "phrase": "medical science liaison"
+          },
+          {
+            "label": "it cellule staminali",
+            "phrase": "cellule staminali"
+          },
+          {
+            "label": "it ricerca traslazionale",
+            "phrase": "ricerca traslazionale"
+          },
+          {
+            "label": "it sviluppo clinico",
+            "phrase": "sviluppo clinico"
+          }
+        ]
+      },
+      {
+        "name": "Netherlands",
+        "countries": [
+          "nl"
+        ],
+        "every_days": 1,
+        "searches": [
+          {
+            "label": "set1 iPSC",
+            "phrase": "iPSC"
+          },
+          {
+            "label": "set1 cardiac organoid",
+            "phrase": "cardiac organoid"
+          },
+          {
+            "label": "set1 cardiomyocyte",
+            "phrase": "cardiomyocyte"
+          },
+          {
+            "label": "set1 cardiac disease modelling",
+            "phrase": "cardiac disease modelling"
+          },
+          {
+            "label": "set2 cell therapy + scientist",
+            "phrase": "cell therapy",
+            "or": "scientist researcher"
+          },
+          {
+            "label": "set2 extracellular vesicles + scientist",
+            "phrase": "extracellular vesicles",
+            "or": "scientist researcher"
+          },
+          {
+            "label": "set2/9 stem cell",
+            "phrase": "stem cell"
+          },
+          {
+            "label": "set3 translational research + cardio",
+            "phrase": "translational research",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set3 translational medicine + cardio",
+            "phrase": "translational medicine",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set4 medical affairs",
+            "phrase": "medical affairs"
+          },
+          {
+            "label": "set4 medical advisor",
+            "phrase": "medical advisor"
+          },
+          {
+            "label": "set4 clinical research physician",
+            "phrase": "clinical research physician"
+          },
+          {
+            "label": "set4/7 medical monitor",
+            "phrase": "medical monitor"
+          },
+          {
+            "label": "set5 clinical development",
+            "phrase": "clinical development"
+          },
+          {
+            "label": "set5 drug development",
+            "phrase": "drug development"
+          },
+          {
+            "label": "set5 R&D (pharma/biotech)",
+            "phrase": "R&D",
+            "or": "pharmaceutical biotech pharma clinical"
+          },
+          {
+            "label": "set7 clinical scientist + cardio",
+            "phrase": "clinical scientist",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set9 cardiovascular research",
+            "phrase": "cardiovascular research"
+          },
+          {
+            "label": "extra: medical science liaison",
+            "phrase": "medical science liaison"
+          }
+        ]
+      },
+      {
+        "name": "Rest of Europe",
+        "countries": [
+          "de",
+          "fr",
+          "at",
+          "be",
+          "ch",
+          "es",
+          "pl",
+          "gb"
+        ],
+        "every_days": 2,
+        "searches": [
+          {
+            "label": "set1 iPSC",
+            "phrase": "iPSC"
+          },
+          {
+            "label": "set2 cell therapy + scientist",
+            "phrase": "cell therapy",
+            "or": "scientist researcher"
+          },
+          {
+            "label": "set3 translational + cardio",
+            "phrase": "translational research",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set4 medical affairs",
+            "phrase": "medical affairs"
+          },
+          {
+            "label": "set4 medical advisor",
+            "phrase": "medical advisor"
+          },
+          {
+            "label": "set4/7 medical monitor",
+            "phrase": "medical monitor"
+          },
+          {
+            "label": "set7 clinical scientist + cardio",
+            "phrase": "clinical scientist",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set9 cardiovascular research",
+            "phrase": "cardiovascular research"
+          },
+          {
+            "label": "extra: medical science liaison",
+            "phrase": "medical science liaison"
+          }
+        ]
+      },
+      {
+        "name": "Singapore",
+        "countries": [
+          "sg"
+        ],
+        "every_days": 3,
+        "searches": [
+          {
+            "label": "set1 iPSC",
+            "phrase": "iPSC"
+          },
+          {
+            "label": "set2 cell therapy + scientist",
+            "phrase": "cell therapy",
+            "or": "scientist researcher"
+          },
+          {
+            "label": "set3 translational + cardio",
+            "phrase": "translational research",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set4 medical affairs",
+            "phrase": "medical affairs"
+          },
+          {
+            "label": "set4 medical advisor",
+            "phrase": "medical advisor"
+          },
+          {
+            "label": "set4/7 medical monitor",
+            "phrase": "medical monitor"
+          },
+          {
+            "label": "set7 clinical scientist + cardio",
+            "phrase": "clinical scientist",
+            "or": "cardio cardiac cardiovascular cardiology cardiologist cardiologo"
+          },
+          {
+            "label": "set9 cardiovascular research",
+            "phrase": "cardiovascular research"
+          },
+          {
+            "label": "extra: medical science liaison",
+            "phrase": "medical science liaison"
+          }
+        ]
+      }
+    ]
   },
   "hh": {
     "enabled": false,
