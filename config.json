@@ -217,7 +217,7 @@
       "host": "novartis.wd3.myworkdayjobs.com",
       "tenant": "novartis",
       "site": "Novartis_Careers",
-      "enabled": true,
+      "enabled": false,
       "max_per_query": 60,
       "queries": [
         "medical science liaison",
