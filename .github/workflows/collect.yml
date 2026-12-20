@@ -26,6 +26,8 @@ jobs:
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          # manual runs ("Run workflow") search every country; daily runs rotate them
+          FORCE_ALL_TIERS: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
 
       - name: Commit updated feed
         run: |
