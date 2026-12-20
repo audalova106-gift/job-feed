@@ -30,7 +30,33 @@ CONFIG_PATH = os.path.join(ROOT, "config.json")
 SEEN_PATH = os.path.join(ROOT, "data", "seen.json")
 FEED_PATH = os.path.join(ROOT, "data", "vacancies.json")
 UA = {"User-Agent": "job-feed/1.0 (personal job search)"}
+BROWSER_HEADERS = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/126.0 Safari/537.36"),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 TODAY = dt.date.today().isoformat()
+RETRY_WAITS = (4, 10, 20)  # seconds between attempts on 429/5xx
+
+
+def request_with_retry(method, url, **kw):
+    """requests.get/post with a few polite retries on rate limits / temporary errors."""
+    last = None
+    for attempt in range(len(RETRY_WAITS) + 1):
+        r = requests.request(method, url, **kw)
+        if r.status_code not in (429, 500, 502, 503, 504):
+            r.raise_for_status()
+            return r
+        last = r
+        if attempt < len(RETRY_WAITS):
+            wait = RETRY_WAITS[attempt]
+            ra = r.headers.get("Retry-After", "") if hasattr(r, "headers") else ""
+            if str(ra).isdigit():
+                wait = min(int(ra), 60)
+            time.sleep(wait)
+    last.raise_for_status()
+    return last
 
 
 # ---------- helpers ----------
@@ -81,9 +107,14 @@ def collect_adzuna(cfg, errors):
         return []
     a = cfg["adzuna"]
     out = []
+    consecutive_failures = 0
     for country in a["countries"]:
         queries = a["queries"].get(country, a["queries"]["default"])
         for q in queries:
+            if consecutive_failures >= 5:
+                errors.append("adzuna: stopped early after 5 failures in a row (rate limit or outage); "
+                              "remaining queries skipped, they will be tried again tomorrow")
+                return out
             url = f"https://api.adzuna.com/v1/api/jobs/{country}/search/1"
             params = {
                 "app_id": app_id,
@@ -94,11 +125,13 @@ def collect_adzuna(cfg, errors):
                 "sort_by": "date",
             }
             try:
-                r = requests.get(url, params=params, headers=UA, timeout=30)
-                r.raise_for_status()
+                r = request_with_retry("GET", url, params=params, headers=UA, timeout=30)
                 results = r.json().get("results", [])
+                consecutive_failures = 0
             except Exception as e:  # noqa: BLE001
-                errors.append(f"adzuna {country} '{q}': {e}")
+                consecutive_failures += 1
+                errors.append(f"adzuna {country} '{q}': {str(e)[:120]}")
+                time.sleep(a.get("pause_seconds", 3))
                 continue
             for j in results:
                 out.append({
@@ -122,14 +155,13 @@ def collect_hh(cfg, errors):
     out = []
     for q in h["queries"]:
         try:
-            r = requests.get(
-                "https://api.hh.ru/vacancies",
+            r = request_with_retry(
+                "GET", "https://api.hh.ru/vacancies",
                 params={"text": q, "area": h["area"], "period": h.get("period_days", 3),
                         "per_page": 50},
                 headers={**UA, "HH-User-Agent": UA["User-Agent"]},
                 timeout=30,
             )
-            r.raise_for_status()
             items = r.json().get("items", [])
         except Exception as e:  # noqa: BLE001
             errors.append(f"hh.kz '{q}': {e}")
@@ -155,16 +187,23 @@ def collect_workday(cfg, errors):
         if not c.get("enabled", True):
             continue
         endpoint = f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}/jobs"
+        headers = {**BROWSER_HEADERS, "Content-Type": "application/json",
+                   "Origin": f"https://{c['host']}",
+                   "Referer": f"https://{c['host']}/en-US/{c['site']}"}
+        failed = False
         for q in c["queries"]:
+            if failed:
+                break
             offset = 0
             while offset < c.get("max_per_query", 60):
                 body = {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q}
                 try:
-                    r = requests.post(endpoint, json=body, headers=UA, timeout=30)
-                    r.raise_for_status()
+                    r = request_with_retry("POST", endpoint, json=body, headers=headers, timeout=30)
                     data = r.json()
                 except Exception as e:  # noqa: BLE001
-                    errors.append(f"workday {c['name']} '{q}': {e}")
+                    errors.append(f"workday {c['name']} '{q}': {str(e)[:120]} "
+                                  f"(skipping the rest of {c['name']} for this run)")
+                    failed = True
                     break
                 postings = data.get("jobPostings", [])
                 if not postings:
@@ -187,13 +226,12 @@ def collect_workday(cfg, errors):
                 offset += 20
                 if offset >= data.get("total", 0):
                     break
-                time.sleep(0.5)
+                time.sleep(2)
     return out
 
 
 def sitemap_urls(url, depth=2):
-    r = requests.get(url, headers=UA, timeout=30)
-    r.raise_for_status()
+    r = request_with_retry("GET", url, headers=UA, timeout=30)
     root = ET.fromstring(r.content)
     locs = [e.text.strip() for e in root.iter() if e.tag.split("}")[-1] == "loc" and e.text]
     if root.tag.split("}")[-1] == "sitemapindex" and depth > 0:
@@ -253,9 +291,11 @@ def run(cfg, seen, previous_feed):
 
     cap = cfg.get("max_new_per_run", 150)
     new_items, stats = [], {}
+    rejected = {}
     for it in raw:
         stats[it["source"]] = stats.get(it["source"], 0) + 1
         if not title_ok(it["title"], cfg):
+            rejected.setdefault(it["source"], []).append(it["title"])
             continue
         key = norm(it["company"]) + "|" + norm(it["title"])
         if it["id"] in seen["ids"] or key in seen["keys"]:
@@ -281,6 +321,8 @@ def run(cfg, seen, previous_feed):
         "errors": errors,
         "items": items,
     }
+    feed["_rejected_by_title"] = {k: len(v) for k, v in rejected.items()}
+    run.last_rejected = rejected  # printed in the log, not published
     return feed, seen
 
 
@@ -293,9 +335,16 @@ def main():
     seen.setdefault("keys", {})
     previous_feed = load_json(FEED_PATH, {"items": []})
     feed, seen = run(cfg, seen, previous_feed)
+    rejected = getattr(run, "last_rejected", {})
+    feed.pop("_rejected_by_title", None)
     save_json(FEED_PATH, feed)
     save_json(SEEN_PATH, seen)
     print(f"new today: {feed['new_today']} | in feed: {len(feed['items'])} | errors: {len(feed['errors'])}")
+    print("found by source:", feed["raw_found_by_source"])
+    for src, titles in rejected.items():
+        print(f"rejected by title filter - {src}: {len(titles)}; examples:")
+        for t in titles[:8]:
+            print("     *", t[:90])
     for e in feed["errors"]:
         print("  -", e)
 
