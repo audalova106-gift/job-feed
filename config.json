@@ -1,74 +1,216 @@
 {
   "max_new_per_run": 150,
   "keep_days": 7,
-
   "title_include": [
-    "medical", "liaison", "msl", "clinical", "scientist", "biomarker", "translational",
-    "safety", "pharmacovigilance", "physician", "advisor", "adviser", "research",
-    "scientific", "assay", "cell", "graduate", "trainee", "medico", "medica", "medicale",
-    "farmacovigilanza", "ricercatore", "sperimentazione", "stage", "internship",
-    "медицин", "клиническ", "научн", "исследоват", "фармаконадзор", "врач"
+    "medical",
+    "liaison",
+    "msl",
+    "clinical",
+    "scientist",
+    "biomarker",
+    "translational",
+    "safety",
+    "pharmacovigilance",
+    "physician",
+    "research",
+    "scientific",
+    "assay",
+    "cell",
+    "graduate",
+    "trainee",
+    "medico",
+    "medica",
+    "medicale",
+    "farmacovigilanza",
+    "ricercatore",
+    "sperimentazione",
+    "stage",
+    "internship",
+    "медицин",
+    "клиническ",
+    "научн",
+    "исследоват",
+    "фармаконадзор",
+    "врач"
   ],
-
   "title_exclude": [
-    "sales", "representative", "rappresentante", "informatore", "nurse", "infermier",
-    "pharmacist", "farmacista", "account manager", "marketing", "director", "head of",
-    "vice president", "principal", "senior", "sr.", "lead", "manager", "cra ",
-    "clinical research associate", "engineer", "technician", "operator", "driver",
-    "business", "commercial", "представитель", "продаж"
+    "sales",
+    "representative",
+    "rappresentante",
+    "informatore",
+    "nurse",
+    "infermier",
+    "pharmacist",
+    "farmacista",
+    "account manager",
+    "marketing",
+    "director",
+    "head of",
+    "vice president",
+    "principal",
+    "senior",
+    "sr.",
+    "lead",
+    "manager",
+    "cra ",
+    "clinical research associate",
+    "engineer",
+    "technician",
+    "operator",
+    "driver",
+    "business",
+    "commercial",
+    "представитель",
+    "продаж",
+    "insurance",
+    "occupational",
+    "smoking",
+    "dental",
+    "veterinar",
+    "receptionist",
+    "care assistant",
+    "nursing",
+    "pharmacy",
+    "retail",
+    "recruit"
   ],
-
   "location_allow": [
-    "italy", "italia", "milan", "milano", "rome", "roma", "parma", "torino", "turin",
-    "bologna", "firenze", "florence", "napoli", "naples", "padova", "pavia", "verona",
-    "netherlands", "nederland", "amsterdam", "utrecht", "hoofddorp", "haarlemmermeer",
-    "leiden", "rotterdam", "breda",
-    "kazakhstan", "almaty", "astana",
+    "italy",
+    "italia",
+    "milan",
+    "milano",
+    "rome",
+    "roma",
+    "parma",
+    "torino",
+    "turin",
+    "bologna",
+    "firenze",
+    "florence",
+    "napoli",
+    "naples",
+    "padova",
+    "pavia",
+    "verona",
+    "netherlands",
+    "nederland",
+    "amsterdam",
+    "utrecht",
+    "hoofddorp",
+    "haarlemmermeer",
+    "leiden",
+    "rotterdam",
+    "breda",
+    "kazakhstan",
+    "almaty",
+    "astana",
     "singapore",
-    "europe", "emea", "remote",
-    "germany", "munich", "berlin", "frankfurt", "france", "paris", "spain", "madrid",
-    "barcelona", "switzerland", "zurich", "basel", "austria", "vienna", "belgium",
-    "brussels", "poland", "warsaw", "united kingdom", "london", "manchester", "ireland",
-    "dublin", "denmark", "copenhagen", "sweden", "stockholm", "norway", "oslo",
-    "finland", "helsinki", "portugal", "lisbon", "hungary", "budapest", "czech", "prague",
-    "greece", "athens"
+    "europe",
+    "emea",
+    "remote",
+    "germany",
+    "munich",
+    "berlin",
+    "frankfurt",
+    "france",
+    "paris",
+    "spain",
+    "madrid",
+    "barcelona",
+    "switzerland",
+    "zurich",
+    "basel",
+    "austria",
+    "vienna",
+    "belgium",
+    "brussels",
+    "poland",
+    "warsaw",
+    "united kingdom",
+    "london",
+    "manchester",
+    "ireland",
+    "dublin",
+    "denmark",
+    "copenhagen",
+    "sweden",
+    "stockholm",
+    "norway",
+    "oslo",
+    "finland",
+    "helsinki",
+    "portugal",
+    "lisbon",
+    "hungary",
+    "budapest",
+    "czech",
+    "prague",
+    "greece",
+    "athens"
   ],
-
   "adzuna": {
-    "countries": ["it", "nl", "sg", "de", "fr", "at", "be", "ch", "es", "pl", "gb"],
+    "countries": [
+      "it",
+      "nl",
+      "sg",
+      "de",
+      "fr",
+      "at",
+      "be",
+      "ch",
+      "es",
+      "pl",
+      "gb"
+    ],
     "queries": {
       "it": [
-        "medical science liaison", "medical advisor", "clinical scientist",
-        "biomarker scientist", "translational scientist", "drug safety physician",
-        "medical information", "clinical research physician", "medico farmacovigilanza"
+        "medical science liaison",
+        "medical advisor",
+        "clinical scientist",
+        "biomarker scientist",
+        "translational scientist",
+        "drug safety physician",
+        "medical information",
+        "clinical research physician",
+        "medico farmacovigilanza"
       ],
       "nl": [
-        "medical science liaison", "medical advisor", "clinical scientist",
-        "biomarker scientist", "translational scientist", "drug safety physician"
+        "medical science liaison",
+        "medical advisor",
+        "clinical scientist",
+        "biomarker scientist",
+        "translational scientist",
+        "drug safety physician"
       ],
       "sg": [
-        "medical science liaison", "medical advisor", "clinical scientist",
-        "biomarker scientist", "translational scientist"
+        "medical science liaison",
+        "medical advisor",
+        "clinical scientist",
+        "biomarker scientist",
+        "translational scientist"
       ],
       "default": [
-        "medical science liaison", "medical advisor", "translational scientist"
+        "medical science liaison",
+        "medical advisor",
+        "translational scientist"
       ]
     },
     "max_days_old": 3,
     "results_per_page": 50,
-    "pause_seconds": 1
+    "pause_seconds": 3
   },
-
   "hh": {
-    "enabled": true,
+    "enabled": false,
     "area": 40,
     "period_days": 3,
     "queries": [
-      "медицинский советник", "medical science liaison", "клинический исследователь",
-      "врач фармаконадзор", "научный сотрудник клеточные технологии"
+      "медицинский советник",
+      "medical science liaison",
+      "клинический исследователь",
+      "врач фармаконадзор",
+      "научный сотрудник клеточные технологии"
     ]
   },
-
   "workday": [
     {
       "name": "Novartis",
@@ -78,16 +220,36 @@
       "enabled": true,
       "max_per_query": 60,
       "queries": [
-        "medical science liaison", "medical advisor", "clinical scientist",
-        "translational", "biomarker", "graduate", "trainee"
+        "medical science liaison",
+        "medical advisor",
+        "clinical scientist",
+        "translational",
+        "biomarker",
+        "graduate",
+        "trainee"
       ]
     }
   ],
-
   "sitemap": [
-    {"name": "Chiesi", "base": "https://careers.chiesi.com", "enabled": true},
-    {"name": "Recordati", "base": "https://careers.recordati.com", "enabled": true},
-    {"name": "Dompé", "base": "https://careers.dompe.com", "enabled": true},
-    {"name": "Novo Nordisk", "base": "https://careers.novonordisk.com", "enabled": true}
+    {
+      "name": "Chiesi",
+      "base": "https://careers.chiesi.com",
+      "enabled": true
+    },
+    {
+      "name": "Recordati",
+      "base": "https://careers.recordati.com",
+      "enabled": true
+    },
+    {
+      "name": "Dompé",
+      "base": "https://careers.dompe.com",
+      "enabled": false
+    },
+    {
+      "name": "Novo Nordisk",
+      "base": "https://careers.novonordisk.com",
+      "enabled": true
+    }
   ]
 }
