@@ -1,15 +1,86 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "attribution": "Includes listings from Adzuna (https://www.adzuna.com), company career sites and hh.kz.",
- "new_today": 39,
+ "new_today": 5,
  "raw_found_by_source": {
   "Chiesi careers": 60,
   "Recordati careers": 36,
   "Novo Nordisk careers": 26,
-  "Adzuna": 509
+  "Adzuna": 137
  },
  "errors": [],
  "items": [
+  {
+   "id": "adzuna:6012042656",
+   "title": "Market Development Specialist, Cardiovascular Diagnostics & Services",
+   "company": "Medtronic",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6012042656?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-20",
+   "source": "Adzuna",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "adzuna:6010011385",
+   "title": "PhD in Computational modeling of cell signaling in cardiovascular regeneration",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6010011385?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-18",
+   "source": "Adzuna",
+   "matched": [
+    "PhD + cardio (NL)",
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "adzuna:6010011664",
+   "title": "PhD in Haptic perception in Teleoperation",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6010011664?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-18",
+   "source": "Adzuna",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "adzuna:6010011629",
+   "title": "PhD in System Integration for Bidirectional Teleoperation",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6010011629?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-18",
+   "source": "Adzuna",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "adzuna:6012042668",
+   "title": "Technical Product Owner (TPO) - Medical Information",
+   "company": "Cognizant",
+   "location": "Singapore",
+   "country": "SG",
+   "url": "https://www.adzuna.sg/details/6012042668?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-20",
+   "source": "Adzuna",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-21"
+  },
   {
    "id": "recordati:1380285855",
    "title": "München Medical Science Liaison (mfd) North West Germany",
