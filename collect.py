@@ -169,6 +169,7 @@ def collect_adzuna(cfg, errors):
                         "url": j.get("redirect_url", ""),
                         "posted": (j.get("created") or "")[:10],
                         "source": "Adzuna",
+                        "snippet": clean(j.get("description"))[:300],
                         "matched": [label],
                     })
                 time.sleep(a.get("pause_seconds", 3))
@@ -365,7 +366,7 @@ def run(cfg, seen, previous_feed):
 
     feed = {
         "generated": TODAY,
-        "attribution": "Includes listings from Adzuna (https://www.adzuna.com), company career sites and hh.kz.",
+        "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
         "new_today": len(new_items),
         "raw_found_by_source": stats,
         "errors": errors,
