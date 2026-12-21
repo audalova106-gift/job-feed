@@ -1,12 +1,12 @@
 {
  "generated": "2026-12-21",
- "attribution": "Includes listings from Adzuna (https://www.adzuna.com), company career sites and hh.kz.",
- "new_today": 5,
+ "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
+ "new_today": 1,
  "raw_found_by_source": {
-  "Chiesi careers": 60,
-  "Recordati careers": 36,
-  "Novo Nordisk careers": 26,
-  "Adzuna": 137
+  "Chiesi careers": 57,
+  "Recordati careers": 35,
+  "Novo Nordisk careers": 27,
+  "Adzuna": 442
  },
  "errors": [],
  "items": [
@@ -77,6 +77,23 @@
    "posted": "2026-12-20",
    "source": "Adzuna",
    "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "adzuna:6015367679",
+   "title": "Regional Medical Advisor Rx (m/w/d) Deutschland Dermatologie",
+   "company": "Michael Page",
+   "location": "Deutschland",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6015367679?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-21",
+   "source": "Adzuna",
+   "snippet": "Intro Verantwortung für die medizinische Strategie und KOL-Betreuung Schnittstellenfunktion zwischen Medical Affairs, Market Access und Commercial Firmenprofil Für ein international tätiges Pharmaunternehmen suchen wir einen Regional Medical Advisor (m/w/d) Dermatologie Rx In dieser vielseitigen Med",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical advisor",
     "set4 medical affairs"
    ],
    "first_seen": "2026-12-21"
