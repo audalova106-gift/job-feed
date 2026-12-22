@@ -1,15 +1,106 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 1,
+ "new_today": 6,
  "raw_found_by_source": {
-  "Chiesi careers": 57,
+  "Chiesi careers": 55,
   "Recordati careers": 35,
-  "Novo Nordisk careers": 27,
-  "Adzuna": 442
+  "Novo Nordisk careers": 29,
+  "Adzuna": 341
  },
  "errors": [],
  "items": [
+  {
+   "id": "adzuna:6016105747",
+   "title": "Sso Clinical Trial Associate (Cta)",
+   "company": "Novartis",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6016105747?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-21",
+   "source": "Adzuna",
+   "snippet": "100,000 That’s how many patients participate in our clinical trials at any given time. GCO (Global Clinical Operations) is Novartis’ powerhouse of Global Clinical Operations, redesigned to enable faster trial recruitment and enhanced trial delivery resulting in more timely access for patients to pot",
+   "matched": [
+    "set5 drug development"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "adzuna:6016105671",
+   "title": "Junior Scientist Dsp Lab",
+   "company": "EUROAPI",
+   "location": "Brindisi, Provincia di Brindisi",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6016105671?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-21",
+   "source": "Adzuna",
+   "snippet": "If you are you looking for a new growth experience, we are offering the opportunity to join the R&D team as junior scientist in DSP Lab in our Brindisi plant. Your activities You will focus on: - preparation of solution and suspension - micro and ultrafiltration studies - solvent extraction improvem",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "adzuna:6016106698",
+   "title": "Medical Science Liason Sud Italia",
+   "company": "GiGroup",
+   "location": "Napoli, Provincia di Napoli",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6016106698?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-21",
+   "source": "Adzuna",
+   "snippet": "Proponiamo un’opportunità come: Medical Science Liaison L’azienda nostra cliente è un’azienda farmaceutica internazionale specializzata nello sviluppo e nella commercializzazione di farmaci in area pediatrica ed infettivologica. Il profilo selezionato sarà inserito all’interno del Medical Team. Le a",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "adzuna:6016212257",
+   "title": "Trainee Innovation, Market Access & Medical (m/w/d)",
+   "company": "Schwabe Group",
+   "location": "Durlach, Karlsruhe",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6016212257?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-21",
+   "source": "Adzuna",
+   "snippet": "Über Dr. Willmar Schwabe From Nature. For Health. Dr. Willmar Schwabe ist der weltweit führende Hersteller pflanzlicher Arzneimittel. Als Familienunternehmen mit über 150-jähriger Geschichte und weltweit rund 4.000 Mitarbeitenden stehen wir für Produkte von außergewöhnlich hoher Qualität. Um die Ges",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "adzuna:6016178910",
+   "title": "Pharmaziepraktikant*in im Bereich Medical Affairs - Immuno-Respiratory für November 2027 - Inklusiver Job",
+   "company": "Sanofi",
+   "location": "Berlin, Deutschland",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6016178910?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-21",
+   "source": "Adzuna",
+   "snippet": "Bist du bereit, deine Fähigkeiten zu erweitern und gleichzeitig die Zukunft des Gesundheitswesens mitzugestalten? Bei Sanofi kannst du lernen, Fragen stellen und deine Ideen zum Leben erwecken - alles mit der Unterstützung inspirierender Mentor*innen und kollaborativer Teams. Über Sanofi: Wir sind e",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "adzuna:6016537454",
+   "title": "Medical Expert, Rescue Therapy & Infectious Diseases",
+   "company": "Mundipharma",
+   "location": "Schweiz",
+   "country": "CH",
+   "url": "https://www.adzuna.ch/details/6016537454?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Medical Expert, Rescue Therapy & Infectious Diseases Location: Switzerland (Field-based) Department: Medical Job type: Permanent Reports to: LCM Medical Director Join us and make a difference when it matters most! At Mundipharma, we are deeply committed to improving patient outcomes and advancing he",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "adzuna:6012042656",
    "title": "Market Development Specialist, Cardiovascular Diagnostics & Services",
