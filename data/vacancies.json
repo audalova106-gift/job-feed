@@ -1,15 +1,145 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 6,
+ "new_today": 9,
  "raw_found_by_source": {
-  "Chiesi careers": 55,
-  "Recordati careers": 35,
-  "Novo Nordisk careers": 29,
-  "Adzuna": 341
+  "Chiesi careers": 54,
+  "Recordati careers": 34,
+  "Novo Nordisk careers": 33,
+  "Adzuna": 66
  },
  "errors": [],
  "items": [
+  {
+   "id": "chiesi:1363457857",
+   "title": "Madrid Communication Trainee",
+   "company": "Chiesi",
+   "location": "",
+   "country": "",
+   "url": "https://careers.chiesi.com/job/Madrid-Communication-Trainee/1363457857/",
+   "posted": "",
+   "source": "Chiesi careers",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "recordati:1382090655",
+   "title": "Milano Clinical Pharmacology and Pharmacokinetics Specialist",
+   "company": "Recordati",
+   "location": "",
+   "country": "",
+   "url": "https://careers.recordati.com/job/Milano-Clinical-Pharmacology-and-Pharmacokinetics-Specialist/1382090655/",
+   "posted": "",
+   "source": "Recordati careers",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "adzuna:6017363794",
+   "title": "Msl Interventional Radiology (Italy Based)",
+   "company": "Guerbet",
+   "location": "Italia",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017363794?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "We are a global leader in medical imaging, offering an extensive portfolio of pharmaceuticals, medical devices, digital and AI solutions, for diagnostic and interventional imaging. As a pioneer in the field of contrast products since the last 95 years ,we continuously innovate. We dedicate 10% of ou",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "adzuna:6017362876",
+   "title": "Vp, Head Vaccine Clinical Sciences Maps",
+   "company": "GSK",
+   "location": "Siena, Provincia di Siena",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017362876?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Site Name: Belgium-Wavre, GSK HQ, Italy - Siena, USA - Maryland - Rockville Posted Date: Feb 16 2026 Business Introduction At GSK, we have bold ambitions for patients, aiming to positively impact the health of 2.5 billion people by the end of the decade. Our R&D focuses on discovering and delivering",
+   "matched": [
+    "set4 medical affairs",
+    "set5 R&D (pharma/biotech)",
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "adzuna:6017089761",
+   "title": "Clinical Scientist",
+   "company": "Amolab",
+   "location": "Lecce, Provincia di Lecce",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017089761?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "DESCRIZIONE Inserita nel comparto R&D, la figura ricercata si occuperà prevalentemente delle seguenti attività: Scrittura di articoli scientifici in inglese sui risultati degli studi clinici e sperimentali condotti con i dispositivi (o i prototipi) dell’azienda; preparazione e sottomissione di abstr",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "adzuna:6017089712",
+   "title": "Immunologist (R&D)",
+   "company": "React4Life",
+   "location": "Genova, Provincia di Genova",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017089712?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Immunologist – R &D Team Location: Genoa, Italy Department : R&D – Immunology Start date: By the end of 2026 We are looking for an Immunologist to join our R&D team in Genoa, Italy. We are a fast-growing biotech company working at the intersection of advanced in vitro models, Organ-on-Chip technolog",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "adzuna:6017089660",
+   "title": "Biologist / Biotechnologist — Biomedical Research",
+   "company": "FemtoRays",
+   "location": "Trento, Provincia di Trento",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017089660?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "We're looking for a Biologist or Biotechnologist with a background in biomedical research to join our team working on photonic biosensors for in vitro diagnostics. Role details You will: Prepare and functionalize biosensor surfaces (nucleic acids, antibodies, polymers) Handle biological fluids (sali",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "adzuna:6017088222",
+   "title": "ASSOCIATE SCIENTIST",
+   "company": "Adecco Italia",
+   "location": "Siena, Provincia di Siena",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017088222?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "For a Pharmaceutical company, we are looking for an ASSOCIATE SCIENTIST The associate Associate Scientist is expected to support the testing of scientific studies for vaccine technical programs as they progress from early development into Phase I/II, Phase III, technology transfer and process perfor",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "adzuna:6017707813",
+   "title": "Medical Affairs Intern – Digital, AI & Med Ed",
+   "company": "Santen",
+   "location": "Amsterdam, Noord-Holland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6017707813?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Job Description Job Description Role purpose Support the development and execution of innovative digital, AI and medical education initiatives within Medical Affairs, gaining practical experience at the intersection of healthcare, technology, scientific education and data. The intern would work clos",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-23"
+  },
   {
    "id": "adzuna:6016105747",
    "title": "Sso Clinical Trial Associate (Cta)",
