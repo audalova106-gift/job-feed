@@ -1,15 +1,669 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 9,
+ "new_today": 43,
  "raw_found_by_source": {
   "Chiesi careers": 54,
-  "Recordati careers": 34,
+  "Recordati careers": 36,
   "Novo Nordisk careers": 33,
-  "Adzuna": 66
+  "Adzuna": 370
  },
  "errors": [],
  "items": [
+  {
+   "id": "chiesi:1380308457",
+   "title": "Brussels Medical Advisor",
+   "company": "Chiesi",
+   "location": "",
+   "country": "",
+   "url": "https://careers.chiesi.com/job/Brussels-Medical-Advisor/1380308457/",
+   "posted": "",
+   "source": "Chiesi careers",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "recordati:1382158855",
+   "title": "Milano Junior Chemical Researcher",
+   "company": "Recordati",
+   "location": "",
+   "country": "",
+   "url": "https://careers.recordati.com/job/Milano-Junior-Chemical-Researcher/1382158855/",
+   "posted": "",
+   "source": "Recordati careers",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018655732",
+   "title": "MSL Cardiovascular - Emilia-Romagna, Marche, Umbria",
+   "company": "Novartis",
+   "location": "Italia",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018655732?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Salary Range: 45.300,00 € - 84.100,00 € Job Description Summary The Medical Scientific Liaison (MSL) acts as a scientific ambassador, enabling high quality, peer to peer scientific exchange with Healthcare Professionals (HCPs) and Medical Experts (MEs), typically within one TA (Therapeutic Area), bu",
+   "matched": [
+    "set4 medical affairs",
+    "set5 drug development"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018649449",
+   "title": "Junior Medical Advisor",
+   "company": "BI Italia Spa",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018649449?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "As a Jr Medical Advisor Specialty Care you will be a expert for assigned product, providing scientific support within the therapeutic areas to internal and external stakeholders by fostering, cultivating and maintaining credible and unbiased medical and scientific dialogue, in order to ensure an eff",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018649042",
+   "title": "Associate - Medical Affairs Oncology",
+   "company": "Lilly",
+   "location": "Sesto Fiorentino, Provincia di Firenze",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018649042?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "At Lilly, we unite caring with discovery to make life better for people around the world. We are a global healthcare leader headquartered in Indianapolis, Indiana. Our employees around the world work to discover and bring life-changing medicines to those who need them, improve the understanding and ",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018459777",
+   "title": "Medical Science Liaison Oncohematology - Emilia Romagna, Triveneto, Toscana",
+   "company": "AbbVie",
+   "location": "Provincia di Bologna, Emilia-Romagna",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018459777?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Job Description Provide scientific and technical leadership to ensure professional and credible relationships with thought leaders and external experts of strategic importance to Abbvie. Ensure a strong medical and scientific presence for AbbVie in key academic centers by facilitation of research an",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs",
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018459770",
+   "title": "Medical Science Liaison Oncohematology - Lazio, Umbria, Marche, Abruzzo, Molise, Puglia",
+   "company": "AbbVie",
+   "location": "Roma, Provincia di Roma",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018459770?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Job Description Provide scientific and technical leadership to ensure professional and credible relationships with thought leaders and external experts of strategic importance to Abbvie. Ensure a strong medical and scientific presence for AbbVie in key academic centers by facilitation of research an",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs",
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018459789",
+   "title": "Medical Science Liaison Oncohematology - Sicilia, Calabria, Basilicata",
+   "company": "AbbVie",
+   "location": "Italia",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018459789?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Job Description Provide scientific and technical leadership to ensure professional and credible relationships with thought leaders and external experts of strategic importance to AbbVie. Ensure a strong medical and scientific presence for AbbVie in key academic centers by facilitation of research an",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs",
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018459783",
+   "title": "Medical Science Liaison Oncohematology - Lombardia, Piemonte, Liguria, Sardegna",
+   "company": "AbbVie",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018459783?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Job Description Provide scientific and technical leadership to ensure professional and credible relationships with thought leaders and external experts of strategic importance to Abbvie. Ensure a strong medical and scientific presence for AbbVie in key academic centers by facilitation of research an",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs",
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018347050",
+   "title": "Medical Affairs Excellence Internship (Curricolare)",
+   "company": "Johnson and Johnson",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018347050?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "At Johnson & Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and ",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017992493",
+   "title": "Medical Affairs Excellence Internship (Curricolare)",
+   "company": "J&J Family of Companies",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017992493?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018637719",
+   "title": "Product Development Intern",
+   "company": "Catalent",
+   "location": "Aprilia, Provincia di Latina",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018637719?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Catalent è una multinazionale americana, leader nella fornitura globale di tecnologie di delivery, sviluppo, produzione di farmaci, prodotti biologici, terapie geniche e prodotti per la salute dei consumatori. L’azienda vanta una presenza globale attraverso un network industriale tecnologicamente al",
+   "matched": [
+    "set5 drug development"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018649311",
+   "title": "Data System Administrator",
+   "company": "Thermo Fisher Scientific",
+   "location": "Ferentino, Provincia di Frosinone",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018649311?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Data System Administrator Job Brief A Data System Administrator is main responsible to ensure segregation of duty on site. Provide support, training, maintenance of users’ access to equipments/systems on site to ensure accurate system set-up and correct use of system. Location/Division Specific Info",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017994019",
+   "title": "Probiotics Scientist",
+   "company": "Gnosis",
+   "location": "Desio, Provincia di Monza e Brianza",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017994019?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Company Description Gnosis by Lesaffre aims to raise the standard of human health and build a world where proactive health solutions empower people to live longer, happier lives. By exploring the world of microorganisms, we tap into nature’s biological processes to develop solutions that address pre",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017992370",
+   "title": "Clinica Study Unit Internship",
+   "company": "Sanofi Group",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017992370?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Milano Full time R2884248 Clinical Study Unit Intern Milan, Italy About the job Looking to launch your career at the cutting edge of healthcare? Join Sanofi for a chance to develop with mentoring and guidance from inspirational leaders while helping to make an impact on the lives of countless people",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017992369",
+   "title": "Clinical Study Unit Internship",
+   "company": "Sanofi Group",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6017992369?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Milano Full time R2884091 About the job Looking to launch your career at the cutting edge of healthcare? Join Sanofi for a chance to develop with mentoring and guidance from inspirational leaders while helping to make an impact on the lives of countless people worldwide. As Clinical Study Unit Inter",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018647369",
+   "title": "Medical Science Liaison Respiratory Centro Italia",
+   "company": "Sanofi",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018647369?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Qualifica professionale_ Medical Science Liaison Respiratory ASMA e BPCO_ - _ Area di competenza: Marche, Abruzzo, Umbria, Molise_ Informazioni sulla posizione Sanofi Specialty Care è la Business Unit di Sanofi, focalizzata su Immunologia, Oncologia, Malattie Rare e Sclerosi Multipla. Il nostro scop",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018645767",
+   "title": "Medical Science Liaison",
+   "company": "サイネオス・ヘルス",
+   "location": "Roma, Provincia di Roma",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6018645767?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Updated: Today Location: Rome, Lazio, Italy Job ID: 13539 - Not ready to apply? Join our Talent Network Description You are a listener, an educator and a gifted cultivator of new and exciting opportunities grounded in science? The Syneos Health Medical Science Liaison (MSL) serves as the primary fie",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018666793",
+   "title": "PhD on Sleep Apnea assessment from ECG",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6018666793?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Departments, Department of Electrical Engineering Introduction Are you inspired by signal processing and deep learning for medical applications? This project is aimed at sleep apnea, one of the most prevalent sleep disorders, and the impact that it has on cardiovascular health. The goal is to develo",
+   "matched": [
+    "PhD + cardio (NL)",
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018666815",
+   "title": "PhD in Medium-Frequency Transformer Design for Critical-Raw-Material-Reduced Wind Turbines",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6018666815?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Departments, Department of Electrical Engineering Introduction Energy transition relies on materials the world cannot supply fast enough. A single 3 MW direct-drive wind turbine can contain around two tonnes of rare-earth permanent magnets, and hundreds of kilograms of copper are used in transformer",
+   "matched": [
+    "PhD + cardio (NL)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018665537",
+   "title": "PhD In heterogeneous photonic integration for microwave photonics",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6018665537?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Departments, Department of Electrical Engineering Introduction Will future microwave chips have a laser? That is up to you! Microwave technology based on photonics has the lowest noise and highest bandwidth. The next step is to scale this towards optical chips, or photonic integrated circuits. Join ",
+   "matched": [
+    "PhD + cardio (NL)"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018622934",
+   "title": "Doctoral Researchers (f/m/d)",
+   "company": "Universitätsklinikum Aachen AöR",
+   "location": "Aachen, Aachen (Kreis)",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6018622934?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "The Institute of Applied Medical Engineering is seeking Next-Generation Biohybrid Processes and Professionals – From Stem Cells to Clinical Solutions (NextBioPro²) Locations: RWTH Aachen University and University Hospital Aachen (P9: University Hospital Cologne) Operational area: Institute of Applie",
+   "matched": [
+    "set1 iPSC"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018337365",
+   "title": "Doctoral Researchers (f/m/d)",
+   "company": "Uniklinik RWTH Aachen",
+   "location": "Aachen, Aachen (Kreis)",
+   "country": "DE",
+   "url": "https://www.adzuna.de/land/ad/6018337365?se=JiBJrF3_8RG9T98GgRMdPQ&utm_medium=api&utm_source=f2c9a002&v=5F60143228B1FF4505651D3526C2EC91457A30DB",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "The Doctoral Researchers (f/m/d) Next-Generation Biohybrid Processes and Professionals – From Stem Cells to Clinical Solutions (NextBioPro²) Locations: RWTH Aachen University and University Hospital Aachen (P9: University Hospital Cologne) Operational area: ✓ Institute of Applied Medical Engineering",
+   "matched": [
+    "set1 iPSC"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018259365",
+   "title": "PhD Student Neuroscience - (m/f/d)",
+   "company": "Universitätsmedizin Göttingen",
+   "location": "Weende, Göttingen",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6018259365?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "The University Medical Center Göttingen (UMG) unites the Medical Faculty of the Georg-August University and the University Hospital in an integration model. With around 9,700 employees, the UMG and its subsidiaries are one of the largest employers in the region. Our clinics and institutes stand for ",
+   "matched": [
+    "PhD + cardio (EU)",
+    "set1 iPSC"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018093671",
+   "title": "Pharmaziepraktikant*in im Bereich Medical Affairs - Immuno-Respiratory fr November 2027",
+   "company": "Sanofi Group",
+   "location": "Berlin, Deutschland",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6018093671?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Berlin Full time R2884009 Bist du bereit, deine Fähigkeiten zu erweitern und gleichzeitig die Zukunft des Gesundheitswesens mitzugestalten? Bei Sanofi kannst du lernen, Fragen stellen und deine Ideen zum Leben erwecken - alles mit der Unterstützung inspirierender Mentor*innen und kollaborativer Team",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017346019",
+   "title": "Pharmaziepraktikant*in im Bereich Medical Affairs - Immuno-Respiratory für November 2027",
+   "company": "Sanofi",
+   "location": "Berlin, Deutschland",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6017346019?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Bist du bereit, deine Fähigkeiten zu erweitern und gleichzeitig die Zukunft des Gesundheitswesens mitzugestalten? Bei Sanofi kannst du lernen, Fragen stellen und deine Ideen zum Leben erwecken – alles mit der Unterstützung inspirierender Mentor*innen und kollaborativer Teams. Über Sanofi: Wir sind e",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017282894",
+   "title": "Medical Science Liaison Lung Cancer",
+   "company": "GSK",
+   "location": "België",
+   "country": "BE",
+   "url": "https://www.adzuna.be/details/6017282894?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Job Purpose: Through in-field scientific engagement with healthcare providers (HCPs) and external experts (EEs), as Medical Science Liaison (MSL) Lung Cancer you foster a more educated healthcare environment by: Communicating & engaging in a peer-to-peer discussion with HCPs & EEs on treatment guide",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018691918",
+   "title": "Associate specialist - Advanced Cell Models",
+   "company": "Job-Room",
+   "location": "Le Mont-sur-Lausanne, Lausanne",
+   "country": "CH",
+   "url": "https://www.adzuna.ch/details/6018691918?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Associate specialist - Advanced Cell Models Location: Lausanne, Switzerland Work model: On site / Full time Contract type / duration: Permanent Shape the future through scientific breakthroughs and innovation As an Associate Specialist in Advanced Cell Models at Nestlé Research, your mission is to d",
+   "matched": [
+    "set1 iPSC"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017713325",
+   "title": "Medical Science Liaison (Cardiometabolic)",
+   "company": "Sobi",
+   "location": "Zug",
+   "country": "CH",
+   "url": "https://www.adzuna.ch/details/6017713325?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Job Description Key Responsibilities/Scope of the Job Identify, develop and maintain collaborative relationships with KOLs, scientific experts and other medical scientific stakeholder Deliver high quality medical and scientific communications in line with defined communication plans. Support/Organiz",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018116950",
+   "title": "MEDICAL SCIENCE LIAISON - Andalucía Oriental",
+   "company": "Almirall",
+   "location": "Sevilla",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6018116950?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "We’re building the future of medical dermatology by focusing on unmet patient needs and giving people the space to think independently, take ownership and make an impact that matters. Our purpose is simple: to transform patients’ lives by addressing real needs. We work with care, act with courage, k",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018114129",
+   "title": "MSL Mieloma Norte",
+   "company": "Johnson & Johnson",
+   "location": "España",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6018114129?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6016966940",
+   "title": "Medical Science Liaison (MSL) — Dermatology",
+   "company": "Takeda",
+   "location": "España",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6016966940?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "By clicking the “Apply” button, I understand that my employment application process with Takeda will commence and that the information I provide in my application will be processed in line with Takeda’s Privacy Notice and Terms of Use . I further attest that all information I submit in my employment",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017242089",
+   "title": "Medical Advisor Allergan Aesthetics",
+   "company": "AbbVie",
+   "location": "Madrid",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6017242089?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Job Description Execute the Brand medical strategy as defined in the Brand Plan and build brand-aligned medical activities according to local resources and regulations Play an active part within Brand Teams, provides expert medical input and identifies opportunities to work collaboratively with cros",
+   "matched": [
+    "set4 medical advisor"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018543526",
+   "title": "Stratgic Scientific Advisor Breast Cancer",
+   "company": "AstraZeneca España",
+   "location": "Madrid",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6018543526?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "SSA | Strategic Scientific Advisor 1\\. MISIÓN DEL PUESTO Lograr el posicionamiento y la diferenciación de las moléculas de AstraZeneca desde una fase temprana, por medio de un plan estratégico científico que permita desarrollar un engagement bidireccional, codesarrollar proyectos de valor para los p",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017992578",
+   "title": "Immunology Medical Head CSE MCO",
+   "company": "Sanofi Group",
+   "location": "Warszawa, mazowieckie",
+   "country": "PL",
+   "url": "https://www.adzuna.pl/details/6017992578?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Warsaw Full time R2883779 Location: Warsaw, Poland Grade: L4-1 Hiring Manager: Jacek Karas About the job As Immunology Medical Head within our CSE MCO Pharma Medical team, you'll lead the medical and scientific strategy for our Immunology portfolio across the CSE region, with a focus on Dupixent. Yo",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017376981",
+   "title": "Immunology Medical Head CSE MCO",
+   "company": "Sanofi",
+   "location": "Warszawa, mazowieckie",
+   "country": "PL",
+   "url": "https://www.adzuna.pl/details/6017376981?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Location: Warsaw, Poland Grade: L4-1 Hiring Manager: Jacek Karas About the job As Immunology Medical Head within our CSE MCO Pharma Medical team, you'll lead the medical and scientific strategy for our Immunology portfolio across the CSE region, with a focus on Dupixent. You'll also guide and grow a",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018492894",
+   "title": "Medical Advisor - Rheum",
+   "company": "SRG Engineering",
+   "location": "Maidenhead, Windsor & Maidenhead",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6018492894?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Medical Advisor - Rheumatology Job Type: Temporary Location: Berkshire Duration: 12 months (initial) Rate: circa. £450 per day (negotiable - Umbrella)* Role Summary SRG are working with a leading pharmaceutical company where an exciting opportunity has arisen for a Medical Advisor to join a growing ",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6017195193",
+   "title": "VP, International Medical Affairs",
+   "company": "Global Career Consulting",
+   "location": "UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6017195193?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Position Overview Walker Cole International is supporting a leading international pharmaceutical organisation in appointing a Vice President, International Medical Affairs. Based in London, this senior executive will lead medical affairs strategy, teams and professional networks across international",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018098073",
+   "title": "Special Allocation Scheme GP - Clinical Management",
+   "company": "Sutton Primary Care Networks",
+   "location": "Belmont, Sutton",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6018098073?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Job summary The Special Allocation Scheme (SAS) is an NHS service that provides primary medical care to patients who have been removed from, or are unable to access, mainstream general practice due to a history of violent, aggressive, threatening, or other exceptional behaviour that presents a signi",
+   "matched": [
+    "set4/7 medical monitor"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018107404",
+   "title": "Research Assistant",
+   "company": "University of Edinburgh",
+   "location": "UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6018107404?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "Description UE06: £35,302 - £40,704 per annum CMVM / School of Neurological and Cardiovascular Sciences/Institute for Neuroscience and Cardiovascular Research / Centre for Clinical Brain Sciences Full Time: 35 hours per week Fixed term: until 31 January 2028 The Opportunity: Help us redefine what’s ",
+   "matched": [
+    "set9 cardiovascular research"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018528678",
+   "title": "Medical Science Liaison - UK North",
+   "company": "Cyted",
+   "location": "UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6018528678?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-23",
+   "source": "Adzuna",
+   "snippet": "This position brings clinical value to life across the UK by supporting the growth of a diagnostic test for esophageal conditions. What you will do Build partnerships with NHS KOLs and specialists Champion evidence behind diagnostic technology Support real-world use of diagnostic tests Bring frontli",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6016932962",
+   "title": "MSL - Obesity and Related Conditions",
+   "company": "Amgen",
+   "location": "UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6016932962?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-22",
+   "source": "Adzuna",
+   "snippet": "Career Category Sales & Marketing Operations Job Description Join Amgen’s mission of serving patients At Amgen, our mission to serve patients drives everything we do. Obesity care is evolving rapidly, and Amgen is helping shape what comes next for people living with obesity and related conditions — ",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "adzuna:6018660466",
+   "title": "Internship - Medical Affairs, Singapore (July to December 2027)",
+   "company": "GSK",
+   "location": "Rochester Park, Central",
+   "country": "SG",
+   "url": "https://www.adzuna.sg/details/6018660466?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Help us get ahead of disease together with our Specialty Business Area / Specialty Medical Affairs Internship, 2027: Education required: Bachelor's Degree from an accredited college/university, preference in Life Sciences, Pharmaceutical Science, Public Health, Health Sciences, Medical Background or",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-24"
+  },
   {
    "id": "chiesi:1363457857",
    "title": "Madrid Communication Trainee",
