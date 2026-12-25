@@ -1,15 +1,169 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 43,
+ "new_today": 10,
  "raw_found_by_source": {
   "Chiesi careers": 54,
   "Recordati careers": 36,
   "Novo Nordisk careers": 33,
-  "Adzuna": 370
+  "Adzuna": 139
  },
  "errors": [],
  "items": [
+  {
+   "id": "adzuna:6020111300",
+   "title": "Medical Scientist Cell Therapy (North-east Italy)",
+   "company": "Gilead Sciences",
+   "location": "Padova, Provincia di Padova",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6020111300?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "For Current Kite Pharma Employees and Contractors: Please log onto your Internal Career Site At Kite we believe every employee deserves a great leader. As a people leader now or in the future, we expect that you will model and create an environment of inclusion, be intentionally focused on the hirin",
+   "matched": [
+    "set2 cell therapy + scientist",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020107382",
+   "title": "Medical Scientific Liaison - Cardiovascular Diseases",
+   "company": "MSD",
+   "location": "Roma, Provincia di Roma",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6020107382?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Our Medical Affairs team advances patient care by engaging in scientific exchange with external medical experts and industry leaders, ensuring the scientific value of our cardiovascular, thrombosis, and dyslipidemia products is understood. We connect, communicate, and train internal employees to ens",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020103924",
+   "title": "Medical Science Liaison - Nord & Centro Italia",
+   "company": "Theras",
+   "location": "Genova, Provincia di Genova",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6020103924?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Il ruolo di Medical Science Liaison (MSL) riveste un'importanza fondamentale nel contesto della nostra azienda, specializzata distribuzione e nella produzione e di dispositivi biomedicali. Il/La MSL, sotto la guida della Medical Affairs Manager e a supporto dei due membri del team, agisce come inter",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020103785",
+   "title": "R&d and Pipeline Long Term Planning Specialist",
+   "company": "Chiesi Farmaceutici",
+   "location": "Parma, Provincia di Parma",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6020103785?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Date:2 Apr 2026 Department:Global R&D Strategy, Portfolio and Digital Develop Business Area:Accounting/Finance & Control Job Type:Direct Employee Contract Type:Permanent Location:Parma, IT _About us_ - Chiesi is an international research-focused biopharmaceutical group with 90 years’ experience, ope",
+   "matched": [
+    "set5 R&D (pharma/biotech)",
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020111264",
+   "title": "Clinical Trial Coordinator - Client-dedicated",
+   "company": "Thermo Fisher Scientific",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6020111264?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "At Thermo Fisher Scientific, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life - enabling our customers to make the world healthier, cleaner and safer. We provide our teams with the resources needed to achieve individu",
+   "matched": [
+    "set5 drug development"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020107745",
+   "title": "Pharmacovigilance Support",
+   "company": "Viatris",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6020107745?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "VIATRIS ITALIA S.R.L. At VIATRIS, we see healthcare not as it is but as it should be. We act courageously and are uniquely positioned to be a source of stability in a world of evolving healthcare needs. Viatris empowers people worldwide to live healthier at every stage of life. We do so via: Access ",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020105832",
+   "title": "Beauty Assistant Per Farmacia Part Time Negrar di Valpolicella (Vr)",
+   "company": "Dr. Max Italia S.R.L.",
+   "location": "Italia",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6020105832?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Siamo la seconda catena di farmacie presente in Europa in 9 Nazioni, con oltre 3.000 farmacie e più di 20.000 dipendenti. In Italia siamo presenti in 9 Regioni, con oltre 210 farmacie e 1.300 dipendenti. Ci impegniamo a coltivare le relazioni con i nostri clienti, partner e collaboratori e ad invest",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6019865617",
+   "title": "PhD-candidate in Translational Prostate Cancer Biology",
+   "company": "Maastro",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6019865617?se=ViGFHycA8hGO744zrd1vfA&utm_medium=api&utm_source=f2c9a002&v=6430BBDDF1ADC7E13359F064B231A9A5C16D87ED",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Are you passionate about cancer research and curious about how prostate cancer cells and their microenvironment adapt to treatment? Come and join us to combine hands-on laboratory research with patient-derived material and clinical data in translational research. As a team, we are eager to supervise",
+   "matched": [
+    "PhD + cell therapy (NL)",
+    "set2 extracellular vesicles + scientist"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020122677",
+   "title": "R&D Scientist II, Analytical Development",
+   "company": "Thermo Fisher Scientific",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6020122677?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Work Schedule Flex Shifts 40 hrs/wk Environmental Conditions Adherence to all Good Manufacturing Practices (GMP) Safety Standards Job Description ROLE SUMMARY The Scientist II, Analytical Development is an experienced analytical scientist responsible for leading analytical workstreams within pharmac",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "adzuna:6020119942",
+   "title": "Scientist – Cancer Biology & Functional Assay Development",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6020119942?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Departments, Department of Mechanical Engineering Introduction Would you like to develop cancer cell assays that could help advance personalized medicine? Join our multidisciplinary team at TU/e to develop and validate low-input cancer drug-response and immuno-oncology assays on an innovative lab-on",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "chiesi:1380308457",
    "title": "Brussels Medical Advisor",
