@@ -1,15 +1,391 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 10,
+ "new_today": 24,
  "raw_found_by_source": {
   "Chiesi careers": 54,
   "Recordati careers": 36,
   "Novo Nordisk careers": 33,
-  "Adzuna": 139
+  "Adzuna": 492
  },
  "errors": [],
  "items": [
+  {
+   "id": "adzuna:6021054261",
+   "title": "Associate Scientist",
+   "company": "Evotec",
+   "location": "Verona, Provincia di Verona",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6021054261?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "Evotec is a leader in the discovery and development of novel drugs with operational sites in Europe and the US. The Company has built substantial drug discovery and development expertise and a multimodality platform that comprises a unique combination of innovative technologies, data and science for",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021045860",
+   "title": "Scientist I, Manufacturing Sciences",
+   "company": "Thermo Fisher Scientific",
+   "location": "Ferentino, Provincia di Frosinone",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6021045860?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office As part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the worl",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021086084",
+   "title": "Field Scientist – Organoids & Stem Cell",
+   "company": "Bio-Techne",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6021086084?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "By joining Bio-Techne, you’ll join a company with a powerful and positive purpose of enabling cutting-edge research in Life Sciences and Clinical Diagnostics. Bio-Techne, and all of its brands, provides tools for researchers to further treat and prevent disease worldwide. Pay Range (Netherlands): €6",
+   "matched": [
+    "PhD + cell therapy (NL)",
+    "set1 iPSC",
+    "set2/9 stem cell",
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021257907",
+   "title": "Rheumatology Medical Science Liaison – Netherlands",
+   "company": "AbbVie Inc.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6021257907?se=yqa2n-4A8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=f2c9a002&v=22FA9B5E9EF3A42617EB892C355D04912F3B7D9B",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "pAbbVie Inc. in the Netherlands seeks a Medical Science Liaison to act as a scientific and medical expert, engaging with healthcare professionals and supporting medical affairs activities and launch readiness across indications. /ppYou will translate complex science into clear discussions, build tru",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021254757",
+   "title": "Medical Science Liaison Rheumatology",
+   "company": "AbbVie Inc.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6021254757?se=yqa2n-4A8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=f2c9a002&v=3CD56E120912C753D25A870791E7DC26D4FB8769",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "h3Company Description /h3 pbAbout AbbVie /b /p pAbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021199684",
+   "title": "Rheumatology Medical Science Liaison | Scientific Partnerships",
+   "company": "AbbVie",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6021199684?se=yqa2n-4A8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=f2c9a002&v=2F69C05EAA75F20B5B0B788AE631542FFF327100",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "pAbbVie is seeking a Medical Science Liaison to serve as an in-field scientific and medical expert across the Netherlands. You will build trusted partnerships with healthcare professionals and external experts, support medical affairs activities and launch readiness, and translate complex science in",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021257779",
+   "title": "Staff R&D Scientist",
+   "company": "Biopharma Asia",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6021257779?se=lEyAp-4A8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=f2c9a002&v=78E45CCAA6A0022735BC912DEC73A8F72CCBB811",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "pAt Johnson Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and M",
+   "matched": [
+    "set5 R&D (pharma/biotech)",
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021191062",
+   "title": "Clinical Operation Specialist",
+   "company": "Syneos Health, Inc.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6021191062?se=7oeEqe4A8hGLbZKCUa6R5g&utm_medium=api&utm_source=f2c9a002&v=EC1F9F93707DDD42BB69AB19998731E087496BC3",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "pClinical Operation Specialist /p h3Description /h3 pSyneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate com",
+   "matched": [
+    "set5 drug development"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021254793",
+   "title": "Medical Physicist (Myrtle Beach, SC)",
+   "company": "Siemens Healthineers AG",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6021254793?se=OI8dte4A8hGddLK-XsgJ_g&utm_medium=api&utm_source=f2c9a002&v=76C1614931686C5F18EE2FE0A0DBAC721E086F61",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "pJoin us in pioneering breakthroughs in healthcare. For everyone. Everywhere. Sustainably. /ppOur inspiring and caring environment forms a global community that celebrates diversity and individuality. We encourage you to step beyond your comfort zone, offering resources and flexibility to foster you",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021197175",
+   "title": "PhD position on MRI based body electrical conductivity imaging",
+   "company": "UMC Utrecht",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6021197175?se=OI8dte4A8hGddLK-XsgJ_g&utm_medium=api&utm_source=f2c9a002&v=590D78CCA862F1F94D6C50331C8B5EFB7C12A174",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "pHelp develop innovative MRI technology to detect early cancer-related changes and monitor treatment response. Join a multidisciplinary research team advancing personalized cancer care through cutting-edge imaging and AI. /p h3Dit ga je doen /h3 pMagnetic Resonance Imaging (MRI) is central in the jo",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6020113226",
+   "title": "Werkstudent, Medical Affairs (m/w/d)",
+   "company": "ModernaTX",
+   "location": "München, München (Kreis)",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6020113226?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "If you’re interested in this role, please apply in English and include an English version of your Resume/CV. The Role Joining Moderna means advancing mRNA science to transform medicine. Work with exceptional global teams on a broad pipeline and build a career that makes a real difference for patient",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6020096086",
+   "title": "Medical Advisor (f/m/d) - Rare Disease with Focus on Myasthenia Gravis (Neurology)",
+   "company": "Regeneron Pharmaceuticals",
+   "location": "München, München (Kreis)",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6020096086?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Build our future together: At Regeneron, we use science and innovation to develop life-changing medicines for people with serious diseases. We are seeking a Medical Advisor (f/m/d) to join our Medical Affairs team, supporting our Neurology and Rare Disease activities in Germany with a focus on Myast",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6019887420",
+   "title": "Medical Science Liaison Nord Est",
+   "company": "Teva",
+   "location": "Deutschland",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6019887420?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "We Are Teva We’re Teva, a leading innovative biopharmaceutical company, enabled by a world-class generics business. Whether it’s innovating in the fields of neuroscience and immunology or delivering high-quality medicine worldwide, we’re dedicated to addressing patients’ needs now and in the future.",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6019885030",
+   "title": "Medical Science Liaison I",
+   "company": "Teva",
+   "location": "Deutschland",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6019885030?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "We Are Teva We’re Teva, a leading innovative biopharmaceutical company, enabled by a world-class generics business. Whether it’s innovating in the fields of neuroscience and immunology or delivering high-quality medicine worldwide, we’re dedicated to addressing patients’ needs now and in the future.",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021428580",
+   "title": "MSL - Responsable Médical Dermatologie Sud-Est H/F",
+   "company": "Leo Pharma",
+   "location": "Lyon, Rhône",
+   "country": "FR",
+   "url": "https://www.adzuna.fr/land/ad/6021428580?se=ZB4Y0u4A8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=f2c9a002&v=C9A7553066778913CE855526CB833B02EB43E488",
+   "posted": "2026-12-26",
+   "source": "Adzuna",
+   "snippet": "Application deadline: Location: Auvergne-Rhone-Alpes/PACA 69001, Auvergne-Rhône-Alpes, France Contract type: Permanent Job ID: 5098 Faites avancer la dermatologie : apportez votre expertise scientifique au plus près des professionnels de santé et des patients. LEO Pharma est un leader mondial en der",
+   "matched": [
+    "set4 medical advisor"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6020180336",
+   "title": "Medical Science Liaison Cardiometabolic - Belux",
+   "company": "Sobi",
+   "location": "België",
+   "country": "BE",
+   "url": "https://www.adzuna.be/details/6020180336?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Job Description As a Medical Science Liaison (MSL) , you’ll be working in an international environment in which you can develop your talent and realize ideas and innovations within a small, passionate and high-performing team. You’ll be given the chance to hone your strategic mindset while showcasin",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6020011073",
+   "title": "Medical Science Liaison - Spain",
+   "company": "Eumedica",
+   "location": "België",
+   "country": "BE",
+   "url": "https://www.adzuna.be/details/6020011073?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "EUMEDICA SA is an independent pharmaceutical company headquartered in Belgium specialising in niche hospital products. Our aim is to ensure the continuity of medical care for patients with serious and rare diseases. EUMEDICA SA also offers solutions for the logistical needs of internationally active",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6019333483",
+   "title": "Epidemiology Trainee",
+   "company": "Johnson and Johnson",
+   "location": "Allschwil, Arlesheim",
+   "country": "CH",
+   "url": "https://www.adzuna.ch/details/6019333483?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "At Johnson & Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and ",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6020543134",
+   "title": "MSL Oftalmologa - Andaluca",
+   "company": "IQVIA",
+   "location": "Madrid",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6020543134?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "Madrid, Spain Full time R1579130 MSL Oftalmología - Andalucía Descripción Tipo de contrato:Fijo discontinuo Número de vacantes:1 Remuneración anual:40.000 brutos fijo/año 15% bonus ¿Te apasiona la ciencia, el entorno médico y quieres desarrollar tu carrera dentro del área de oftalmología? ¡Esta pued",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6019720099",
+   "title": "Stratgic Scientific Advisor Breast Cancer",
+   "company": "AstraZeneca",
+   "location": "España",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6019720099?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "SSA | Strategic Scientific Advisor 1. MISIÓN DEL PUESTO Lograr el posicionamiento y la diferenciación de las moléculas de AstraZeneca desde una fase temprana, por medio de un plan estratégico científico que permita desarrollar un engagement bidireccional, codesarrollar proyectos de valor para los pa",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6019745718",
+   "title": "Medical Science Liaison & Medical Training Specialist (K/M)",
+   "company": "Antal Pharma & Medical Devices",
+   "location": "Warszawa, mazowieckie",
+   "country": "PL",
+   "url": "https://www.adzuna.pl/land/ad/6019745718?se=OIiWLu8A8hG9T98GgRMdPQ&utm_medium=api&utm_source=f2c9a002&v=9B92FBDCF50047EFF3778AA4F3660F8DCF81F60A",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Medical Science Liaison & Medical Training Specialist (K/M) Miejsce pracy: Warszawa Rekrutujemy dla Naszym Klientem jest międzynarodowa firma farmaceutyczna specjalizująca się w zdrowiu hormonalnym kobiet i mężczyzn. Firma rozwija i dostarcza terapie stosowane m.in. w ginekologii, płodności i medycy",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6020658411",
+   "title": "Medical Writer",
+   "company": "Oxford PharmaGenesis",
+   "location": "UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6020658411?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "At Oxford PharmaGenesis, we have an exciting opportunity for an experienced Medical Writer to join our growing team working across several client accounts within rare diseases, pain and oncology. The team is based in our Oxfordshire office, and we are looking for someone who can join us there 1–2 da",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6019709023",
+   "title": "Medical Writer",
+   "company": "Nucleus Global",
+   "location": "London, UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6019709023?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "About Nucleus Global Nucleus Global is part of iNIZIO, a global healthcare consulting and communications group. This group supports some of the world's leading life sciences companies by providing a full suite of advisory, medical, marketing, communications, patient, and partner engagement services.",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "adzuna:6021043177",
+   "title": "Research Assistant",
+   "company": "University of Oxford",
+   "location": "UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021043177?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-25",
+   "source": "Adzuna",
+   "snippet": "Contract & job type: Full-time, Fixed-term for 5-years About us: At the Department of Physiology Anatomy & Genetics (DPAG) we undertake discovery science where we reassemble physiological processes at the molecular, cellular, tissue and systems level of organisation. In so doing we provide a bridge ",
+   "matched": [
+    "set9 cardiovascular research"
+   ],
+   "first_seen": "2026-12-26"
+  },
   {
    "id": "adzuna:6020111300",
    "title": "Medical Scientist Cell Therapy (North-east Italy)",
