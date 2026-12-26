@@ -298,6 +298,10 @@
             "label": "dottorato + cardio (IT)",
             "phrase": "dottorato",
             "or": "cardio cardiaco cardiovascolare staminali"
+          },
+          {
+            "label": "medical manager (IT)",
+            "phrase": "medical manager"
           }
         ]
       },
@@ -564,5 +568,13 @@
       "base": "https://careers.novonordisk.com",
       "enabled": true
     }
-  ]
+  ],
+  "manager_exempt": {
+    "phrases": [
+      "medical manager"
+    ],
+    "countries": [
+      "IT"
+    ]
+  }
 }
