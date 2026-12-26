@@ -70,11 +70,22 @@ def clean(s):
     return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
 
 
-def title_ok(title, cfg):
+def senior_exempt(title, cfg, country=""):
+    """True when a title is a 'Medical Manager'-type post in a country where we let it through."""
+    ex = cfg.get("manager_exempt") or {}
+    t = (title or "").lower()
+    return bool(country) and country.upper() in [c.upper() for c in ex.get("countries", [])] \
+        and any(p in t for p in ex.get("phrases", []))
+
+
+def title_ok(title, cfg, country=""):
     t = (title or "").lower() + " "
     if not any(k in t for k in cfg["title_include"]):
         return False
-    return not any(k in t for k in cfg["title_exclude"])
+    excl = cfg["title_exclude"]
+    if senior_exempt(title, cfg, country):
+        excl = [k for k in excl if k != "manager"]   # still excludes senior, head of, lead, director
+    return not any(k in t for k in excl)
 
 
 def location_ok(text, cfg):
@@ -321,9 +332,11 @@ def run(cfg, seen, previous_feed):
     stats, rejected, relevant, label_keys = {}, {}, [], {}
     for it in raw:
         stats[it["source"]] = stats.get(it["source"], 0) + 1
-        if not title_ok(it["title"], cfg):
+        if not title_ok(it["title"], cfg, it.get("country", "")):
             rejected.setdefault(it["source"], []).append(it["title"])
             continue
+        if senior_exempt(it["title"], cfg, it.get("country", "")):
+            it["senior_title"] = True
         key = norm(it["company"]) + "|" + norm(it["title"])
         relevant.append((it, key))
         for lab in it.get("matched", []):
