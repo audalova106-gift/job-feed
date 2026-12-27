@@ -1,15 +1,105 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 24,
+ "new_today": 6,
  "raw_found_by_source": {
   "Chiesi careers": 54,
   "Recordati careers": 36,
   "Novo Nordisk careers": 33,
-  "Adzuna": 492
+  "Adzuna": 106
  },
  "errors": [],
  "items": [
+  {
+   "id": "adzuna:6022029313",
+   "title": "Medical Affairs Internship",
+   "company": "Sanofi",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6022029313?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-26",
+   "source": "Adzuna",
+   "snippet": "Medical Affairs Intern Milan, Italy About the job Looking to launch your career at the cutting edge of healthcare? Join Sanofi for a chance to develop with mentoring and guidance from inspirational leaders while helping to make an impact on the lives of countless people worldwide. As a Medical Affai",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "adzuna:6022027521",
+   "title": "Direzione Medica Nel Settore Farmaceutico",
+   "company": "Alma Laboris Business School",
+   "location": "Palermo, Provincia di Palermo",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6022027521?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-26",
+   "source": "Adzuna",
+   "snippet": "Alma Laboris ha aperto i colloqui per i percorsi online di eccellenza nell'Industria Farmaceutica, offrendo agevolazioni di inserimento professionale per il progresso di carriera. L'obiettivo primario è formare e specializzare individui da presentare alle aziende partner del network. Il percorso for",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "adzuna:6022027556",
+   "title": "Direzione Medica Settore Farmacetuco",
+   "company": "Alma Laboris Business School",
+   "location": "Bologna, Provincia di Bologna",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6022027556?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-26",
+   "source": "Adzuna",
+   "snippet": "Alma Laboris ha aperto i colloqui per i percorsi online di eccellenza nell'Industria Farmaceutica, offrendo agevolazioni di inserimento professionale per il progresso di carriera. L'obiettivo primario è formare e specializzare individui da presentare alle aziende partner del network. Il percorso for",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "adzuna:6022039440",
+   "title": "Ricercatore Agronomo (021763)",
+   "company": "Hunters Group S.r.l.",
+   "location": "Pordenone, Provincia di Pordenone",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6022039440?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-26",
+   "source": "Adzuna",
+   "snippet": "Per azienda di ricerca e sviluppo e tecnologia che opera nel settore dell’agricoltura verticale, stiamo ricercando un Ricercatore Agronomo. La risorsa si occuperà di: - Condurre le prove sperimentali finalizzate a sviluppare protocolli di coltivazione in sistemi di vertical farming per produzioni ve",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "adzuna:6019839334",
+   "title": "Informatori e informatrici Scientifici del Farmaco",
+   "company": "Deltha Pharma",
+   "location": "Cesena, Provincia di Forlì-Cesena",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6019839334?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-24",
+   "source": "Adzuna",
+   "snippet": "Deltha Pharma è prima di tutto una comunità di persone. Da oltre 10 anni operiamo nel settore degli integratori alimentari con un obiettivo chiaro: migliorare la qualità della vita attraverso prodotti efficaci e sostenibili, sviluppati nel rispetto dell’etica scientifica e delle persone. Collaboriam",
+   "matched": [
+    "medical manager (IT)"
+   ],
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "adzuna:6022047644",
+   "title": "PhD in the Physics of Flowing Soft Glassy Materials",
+   "company": "Eindhoven University of Technology",
+   "location": "Eindhoven, Noord-Brabant",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6022047644?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-26",
+   "source": "Adzuna",
+   "snippet": "Departments, Department of Applied Physics and Science Education Introduction Are you fascinated by materials that are neither solid nor liquid, and curious why mayonnaise holds its shape on a spoon yet flows when you spread it? Job Description The challenge. Squeeze enough droplets of oil into wate",
+   "matched": [
+    "PhD + cardio (NL)"
+   ],
+   "first_seen": "2026-12-27"
+  },
   {
    "id": "adzuna:6021054261",
    "title": "Associate Scientist",
