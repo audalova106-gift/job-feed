@@ -1,20 +1,736 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 4,
+ "new_today": 47,
  "raw_found_by_source": {
   "Chiesi careers": 54,
-  "Recordati careers": 36,
+  "Recordati careers": 35,
   "Novo Nordisk careers": 34,
-  "Adzuna": 236
+  "Adzuna": 221
  },
- "errors": [
-  "adzuna fr 'extra: medical science liaison': 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/fr/search/1?app_id=f2c9a00",
-  "adzuna fr 'PhD + cardio (EU)': 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/fr/search/1?app_id=f2c9a00",
-  "adzuna at 'set4 medical affairs': 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/at/search/1?app_id=f2c9a00",
-  "adzuna ch 'set4 medical affairs': 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/ch/search/1?app_id=f2c9a00"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "adzuna:6023286631",
+   "title": "Oncohematology Medical Affairs Scientific Partner — Italy",
+   "company": "AbbVie",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6023286631?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "AbbVie is seeking a Medical Science Liaison to provide scientific leadership and build credible relationships with thought leaders and external experts in the assigned therapeutic area. The role supports research and educational initiatives, clinical studies, medical projects, and scientific informa",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023742770",
+   "title": "(Study Start-up) Initiation Clinical Research",
+   "company": "Parexel",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6023742770?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "Everything we do has the potential to impact patient lives, and our Clinical Research Associates (CRAs) take their work seriously, demonstrate empathy, and act with heart. They also perform with urgency, navigating our streamlined clinical operating model to drive effectiveness, reduce handoffs and ",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023286534",
+   "title": "Clinical Trial Liaison",
+   "company": "Amplity Health",
+   "location": "Padova, Provincia di Padova",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6023286534?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "Join Amplity, the full-service go-to partner of biopharma companies that delivers flexible specialized medical commercial services. No matter where a drug is in its lifecycle, we scale with ease to maximize resources improve impact for all our clients. Through strategic partnerships deep therapeutic",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023989556",
+   "title": "Field Scientist – Organoids & Stem Cell",
+   "company": "Geolance Technologies Inc.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023989556?se=LPPlRFAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=86C9AF8B2D516A728C910BFFD65328FE26E72D0D",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pbBy joining Bio-Techne, you’ll join a company with a powerful and positive purpose of enabling cutting-edge research in Life Sciences and Clinical Diagnostics. Bio-Techne, and all of its brands, provides tools for researchers to further treat and prevent disease worldwide. /b /p pPay Range (Netherl",
+   "matched": [
+    "set1 iPSC",
+    "set2/9 stem cell"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023905129",
+   "title": "Field Scientist – Organoids & Stem Cell",
+   "company": "Bio-Techne Ltd",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023905129?se=LPPlRFAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=0C9D223E1229C4FC09A6CF36E57A4DC34724AD60",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pBy joining Bio-Techne, you’ll join a company with a powerful and positive purpose of enabling cutting‑edge research in Life Sciences and Clinical Diagnostics. Bio-Techne, and all of its brands, provides tools for researchers to further treat and prevent disease worldwide. /ppPay Range (Netherlands)",
+   "matched": [
+    "set1 iPSC",
+    "set2/9 stem cell"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023878861",
+   "title": "Remote EMEA Organoid & Stem Cell Scientific Partner",
+   "company": "Bio-Techne Ltd",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023878861?se=0mSaUFAD8hG9T98GgRMdPQ&utm_medium=api&utm_source=f2c9a002&v=8CC95A6DFF6B8433F54FA3AAB6B86367AA47A54A",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "pBio-Techne is seeking a commercially focused Field Scientist to grow customer adoption and strategic partnerships for its Organoid Stem Cell portfolio across EMEA. The role combines deep scientific expertise, hands-on organoid experience, customer engagement and commercial development, working with",
+   "matched": [
+    "set2/9 stem cell"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6024026214",
+   "title": "Medical Advisor Oncology",
+   "company": "MSD Netherlands",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6024026214?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=8562A2508B97860419725FD8A0E661E62E88EFAC",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3Job Description /h3 pBen jij arts, apotheker of gepromoveerd in een paramedische/life-sciences richting, wil je bijdragen aan de behandeling van patiënten met kanker in Nederland en wil je dé medisch inhoudelijke expert worden binnen onze organisatie? Dan zoeken we jou! /p pVoor onze locatie bHaar",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6024024898",
+   "title": "Medical Scientific Liaison Oncology",
+   "company": "GSK",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6024024898?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=719AB2AF52E504785E8C125B2405879B87A55023",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3Job Purpose /h3pOncology MSL is a pivotal field-based role that connects GSK to the healthcare community. This non-promotional, customer-facing position focuses on advancing clinical practice within an assigned territory to improve patient outcomes. The MSL brings deep clinical and oncology therap",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6024011477",
+   "title": "Medical Advisor",
+   "company": "Prothya Biosolutions Belgium BV",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6024011477?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=4362A119113E2D8802172E885C6476D4D1A289A6",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pAs our Medical Advisor you will contribute to strategic medical planning for the assigned company products. You have the scientific, clinical, academic credentials and experience to be able to engage with thought leaders and represent a central source of medical science and conduit for communicatio",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs",
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6024006252",
+   "title": "Oncology Medical Science Liaison - Gynecologic Pipeline",
+   "company": "GSK",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6024006252?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=B26E1E4EA7677305D014965173A8ADACEDE23246",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pGSK is seeking an Oncology Medical Science Liaison to advance clinical practice in the assigned territory, focusing on gynecologic oncology and pipeline indications. This non-promotional, customer-facing role emphasizes scientific exchange with HCPs and payers to improve patient outcomes. /ppYou wi",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6024003937",
+   "title": "Pharmacovigilance Scientist PV",
+   "company": "Prothya Biosolutions Belgium BV",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6024003937?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=EAAC148C1F78B4FBC4414419F6FDB69B7F81AADB",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pProthya Biosolutions makes life-saving plasma medicines and is proud of it! Every day, Prothya colleagues are delighted to go the extra mile to improve the health of millions of patients worldwide. Are you looking for a position at a flexible, fast-growing company with an interesting history? As a ",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023998710",
+   "title": "Scientific Content Specialist",
+   "company": "Viatris Healthcare B.V.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023998710?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=B762D8B16190B2AF60FBACE2724D77073D727069",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pTurn complex science into engaging content for Dutch healthcare professionals. Viatris is growing its Specialty Care team and is looking for two Scientific Content Specialists in the Netherlands. /p h3Dit ga je doen /h3 ul liDevelop and execute the local scientific content strategy and content cale",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023993085",
+   "title": "Scientific Content Specialist",
+   "company": "7079 Viatris Healthcare B.V.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023993085?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=F22E8F876C5757A1096F8D4C00AE999008D0795E",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pViatris Healthcare B.V. Viatris is a global healthcare company uniquely positioned to bridge the traditional divide between generics and brands, combining the best of both to more holistically address healthcare needs globally. With a mission to empower people worldwide to live healthier at every s",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023986253",
+   "title": "Medical Science Liaison Vaccines",
+   "company": "1936 GlaxoSmithKline B.V.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023986253?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=30CB0C4F9CAA3C67C1B28B013C1185CECE24C3BC",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3Job Purpose /h3pThe Medical Science Liaison – Vaccines (MSL) is a field-based medical role responsible for non-promotional, scientific engagement with healthcare professionals and external experts, with a focus on vaccines and adult immunisation. The MSL gathers and shares scientific and clinical ",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023972624",
+   "title": "Scientific Content Specialist",
+   "company": "Viatris Inc.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023972624?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=35BBDCB2F95804FC3FDE826A3489E0BC968D9BA4",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "Scientific Content Specialist Aplikuj : Amstelveen, North Holland, Netherlands : Praca na pełny etat : Opublikowano 2 dni temu : R Viatris Healthcare B.V. Viatris to globalna firma medyczna, która jest wyjątkowo pozycjonowana, by zniwelować tradycyjne podziały między lekami generycznymi a markami, ł",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023952037",
+   "title": "Medical Affairs Expert, Oncology | Hybrid Impact",
+   "company": "MSD Netherlands",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023952037?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=D04560B836681DA00D94427B8B59592E089A5BD6",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pMSD zoekt voor de locatie Haarlem een Medical Advisor Oncology die als medisch-inhoudelijk expert bijdraagt aan de positionering van oncologische geneesmiddelen. Je bouwt relaties op met medische professionals en wetenschappelijke experts en vertaalt inzichten naar acties en interne strategie. /ppJ",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023923367",
+   "title": "Medical Affairs Expert, Oncology Innovation & Impact",
+   "company": "MSD International",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023923367?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=E22721C0DC6D3E2F54FF1E3BC43C3EC1966FA35F",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pMSD zoekt in Haarlem een Medical Advisor Oncology die medische expertise inzet voor geneesmiddelen en indicaties binnen de oncologie. Je bouwt relaties op met medische professionals en wetenschappelijke experts, communiceert klinische gegevens en vertaalt externe inzichten naar aanbevelingen en de ",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023923349",
+   "title": "Medical Advisor Oncology",
+   "company": "MSD International",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023923349?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=5DFF67D66E69B2EB741FCF6E4AF6D989AD17A08C",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pBen jij arts, apotheker of gepromoveerd in een paramedische/life-sciences richting, wil je bijdragen aan de behandeling van patiënten met kanker in Nederland en wil je dé medisch inhoudelijke expert worden binnen onze organisatie? Dan zoeken we jou! Voor onze locatie Haarlem zijn wij op zoek naar e",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023904527",
+   "title": "Medical Science Liaison Dermatology",
+   "company": "NLD - 9093 Takeda Nederland bv",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023904527?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=3359711A8950145777B595F328F25CFF7BE2E470",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3About the Role /h3pJoin Takeda as a Medical Science Liaison (MSL) in Dermatology and become a trusted scientific partner to healthcare professionals across the Netherlands. In this field-based role, you will drive high-quality scientific exchange, generate valuable medical insights, support eviden",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023826566",
+   "title": "Medical Science Liaison Rheumatology",
+   "company": "AbbVie",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023826566?se=koN0VlAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=60A0C17872D24F7E538EC6F4785DD85422789FF4",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "h3ICompany Description /h3 h3About AbbVie /h3 pAbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic ",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023883444",
+   "title": "Medical Advisor (FBM) Systemic Mastocytosis Netherlands",
+   "company": "Sanofi",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023883444?se=sJO8WFAD8hGxDMp6HVlA6Q&utm_medium=api&utm_source=f2c9a002&v=9DC80EB3EECE4ACCA29DE8566B70A5B812D9F115",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "h3Medical Advisor (FBM) Systemic Mastocytosis Netherlands /h3 ul liLocation: Amsterdam, Netherlands /li liJob type: Full time, field based /li liContract Type: The first contract will be a 1-year FTC which is in line with hiring practices in the Netherlands /li /ul h3About The Job /h3 pMedical Advis",
+   "matched": [
+    "set4 medical advisor"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023883230",
+   "title": "Field Medical Science Partner – Systemic Mastocytosis",
+   "company": "Sanofi",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023883230?se=sJO8WFAD8hGxDMp6HVlA6Q&utm_medium=api&utm_source=f2c9a002&v=85EA257631240351BFE54B54A4E15F9261974F92",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "pSanofi is seeking a Medical Advisor (FBM) for Systemic Mastocytosis in the Netherlands, based in Amsterdam. In this field-based role, you will execute medical and scientific strategy, build trusted relationships with healthcare professionals and institutions, and share balanced scientific informati",
+   "matched": [
+    "set4 medical advisor"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023935532",
+   "title": "Clinical Research Physician",
+   "company": "KCR Placement",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023935532?se=AC3CWlAD8hGxDMp6HVlA6Q&utm_medium=api&utm_source=f2c9a002&v=C7A73AFB9E6A2EE998F54805C78C54BEAACCEC4B",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "ph3Clinical Research Physician /h3 pICON is a global healthcare intelligence and clinical research organisation united by a mission to bring new medicines and treatments to patients faster. /p pAs a values-driven organisation, integrity, collaboration, agility, and inclusion are at the heart of how ",
+   "matched": [
+    "set4 clinical research physician"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023951962",
+   "title": "Clinical Trial Drug Safety Physician",
+   "company": "Erasmus MC",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023951962?se=PgC0XFAD8hGFur9VHpFXvA&utm_medium=api&utm_source=f2c9a002&v=BB3CDDEEADE651B88C91D6320B7894D89B343FB2",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pErasmus MC zoekt een Safety Physician die bijdraagt aan de bewaking van de veiligheid van geneesmiddelen in onderzoek. In deze rol beoordeel je medische veiligheidsmeldingen binnen klinische studies en ondersteun je het PV-team en de Medical Monitors met medische expertise. /ppOok ondersteun je bij",
+   "matched": [
+    "set4/7 medical monitor"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023879660",
+   "title": "Safety Physician HOVON",
+   "company": "Erasmus MC",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023879660?se=PgC0XFAD8hGFur9VHpFXvA&utm_medium=api&utm_source=f2c9a002&v=1004ECC6780B6E55643B43D9D7E7CE91BB4D6D37",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "pAls Safety Physician lever je een belangrijke bijdrage aan het bewaken van de veiligheid van geneesmiddelen in onderzoek. Je beoordeelt medische veiligheidsmeldingen binnen klinische studies en ondersteunt het PV-team en de Medical Monitors met jouw medische expertise. /ph3Je werkzaamheden bestaan ",
+   "matched": [
+    "set4/7 medical monitor"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023982241",
+   "title": "Private Practice Clinical Supervisor-Hybrid - Full-Time-Sign On Bonus in South Holland",
+   "company": "Energy Jobline ZR",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023982241?se=PhHEXlAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=49D59D52F83825353D4A5756A99C59765997080D",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3JOB DESCRIPTION /h3 pIndividual and Family Therapy PLLC is a group private practice located in Homewood, IL and Matteson, IL. We are looking to expand our team with a Clinical Supervisor who is a self-starter, organized, and genuinely passionate about helping clients and other clinicians. /p h3OBJ",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023968703",
+   "title": "Clinical Digital Health Operations Specialist",
+   "company": "Johnson & Johnson",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023968703?se=PhHEXlAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=FB7B65954517EA7E7D27A59445399A0CAA832801",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pJohnson Johnson is hiring a Digital Health Operations Coordinator to support operational delivery of digital health capabilities, including COA, eCOA, ECG and eConsent. /ppApplicants need a bachelor’s or university degree, clinical development and global operations knowledge, and strong project man",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023944814",
+   "title": "Medical Physicist - Radiation Dosimetry",
+   "company": "Medpace",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023944814?se=PhHEXlAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=012BCB016FBC71729BF0065A3AE686A16418FB56",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "ph3Job Summary /h3 pOur imaging services are growing rapidly, and we are currently seeking a full-time, office-based Medical Physicist to join our team. If you want an exciting career where you will use your previous education and expertise to develop and grow your career even further, then this is ",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023924343",
+   "title": "Clinical Development Specialist - Electrophysiology",
+   "company": "Abbott",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023924343?se=PhHEXlAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=B0D28949FED6E5ED250DB86DBB1F99CE7F1C86C7",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3JOB DESCRIPTION /h3 h3About the role; /h3 ul liThe CDS role is non-geographically fixed role that works in competitive accounts to create and increase market share. /li liCDS will be responsible for clinical development in certain centers. /li liGain market share within detractor accounts and with",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023924314",
+   "title": "Electrophysiology Clinical Growth & Strategy Specialist",
+   "company": "Abbott",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023924314?se=PhHEXlAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=A66BE117AB7DB565DBC843511E0918DD277ACEAC",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pAbbott is seeking a Clinical Development Specialist to grow market share in competitive accounts and support clinical development at designated centres. Working with Territory Managers and sales leadership, the role develops account strategies, supports trials and helps bring new centres and physic",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023929395",
+   "title": "Scientist, Bioanalytical Science",
+   "company": "Genmab",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023929395?se=Zpv2YFAD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f2c9a002&v=2C0DF3026375068651F007C37504A9D17A09B2BA",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pAt Genmab, we are dedicated to building extra(not)ordinary® futures, together, by developing antibody products and groundbreaking, knock-your-socks-off KYSO antibody medicines® that change lives and the future of cancer treatment and serious diseases. We strive to create, champion and maintain a gl",
+   "matched": [
+    "PhD + cell therapy (NL)",
+    "set5 drug development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023925114",
+   "title": "Bioanalytical Scientist, Drug Development Insights",
+   "company": "Genmab",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023925114?se=Zpv2YFAD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=f2c9a002&v=1704A9E7A73CDADB81834D0D915EF3BAE31C304D",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pGenmab is seeking a bioanalytical professional for a temporary nine-month position in its Bioanalytical Science department in the Netherlands. You will coordinate non-clinical exploratory and dose-range finding studies, supporting multiple programs with reliable data for research and development de",
+   "matched": [
+    "set5 drug development"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023919616",
+   "title": "Automation Scientist – Immunology & Biotech (R&D/Manufacturing)",
+   "company": "MAT Research",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023919616?se=7BgKY1AD8hG9T98GgRMdPQ&utm_medium=api&utm_source=f2c9a002&v=8B528C48723C4F8CA336BC1D619806749E7ED54B",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pMAT Research in Leiden, Netherlands seeks an Automation Scientist with a strong foundation in Immunology and Biotechnology to drive automation across RD and manufacturing. You will lead strategic automation efforts, manage AutoMATR systems, and ensure data integrity for automated assays, including ",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023849993",
+   "title": "R&D Scientist II, Analytical Development",
+   "company": "Thermo Fisher Scientific Inc.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023849993?se=7BgKY1AD8hG9T98GgRMdPQ&utm_medium=api&utm_source=f2c9a002&v=E63FF9A87C252B2281286A31239DCB35DE86B282",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "h3Work Schedule /h3 pFlex Shifts 40 hrs/wk /p h3Environmental Conditions /h3 pAdherence to all Good Manufacturing Practices (GMP) Safety Standards /p h3Job Description /h3 h3ROLE SUMMARY /h3 pThe Scientist II, Analytical Development is an experienced analytical scientist responsible for leading anal",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023828443",
+   "title": "Global R&D Data Scientist",
+   "company": "Corbion",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023828443?se=7BgKY1AD8hG9T98GgRMdPQ&utm_medium=api&utm_source=f2c9a002&v=37381BD79FD99EC46264AB9E4B0150DD6D29880D",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "pSelect how often (in days) to receive an alert: /p h3Global RD Data Scientist /h3 pJob Category: Research and Development /p pWork Location: Hybrid /p pOffice Location: /p pGorinchem, NL /p pJob Type: Full Time /p pJob ID: 6410 /p pAt Corbion, we exist to champion preservation in all its forms, pre",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023977952",
+   "title": "ANIOS Cardiologie",
+   "company": "Maastricht UMC",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023977952?se=ROQPZ1AD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=AEF19BEDEA29B6F03B14355003EEA7CD72CBC42C",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3Wat ga je doen? /h3 ul liJe geeft samen met het team op enthousiaste wijze vorm aan het zorgproces binnen de klinische patiëntenzorg. /li liAls professional ontwikkel je jezelf voortdurend en werk je zelfstandig, maar ook samen met de collega’s, medisch specialisten en andere disciplines aan kwali",
+   "matched": [
+    "set9 cardiovascular research"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023976667",
+   "title": "Scientist",
+   "company": "Medtronic plc",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023976667?se=ROQPZ1AD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=330DB0DBAD9A2B98CF3B72741D71B89727D96999",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pFlexible Work Arrangement /ppMaastricht, Limburg, Netherlands /ppFull time /ppR82413 /ppCareers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 count",
+   "matched": [
+    "set9 cardiovascular research"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023911585",
+   "title": "Cardiovascular Digital Twin Scientist — Remote/Flex",
+   "company": "Medtronic plc",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023911585?se=ROQPZ1AD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=1AF34F1725CFE7FC5B13DF89BA2FF9673C74DBCD",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pMedtronic plc in Maastricht, Netherlands, invites applications for a full-time position within the Cardiovascular Digital Twin Network. The role blends on-site collaboration with remote work opportunities and may require travel across Europe for coordination with partners. /ppThe successful candida",
+   "matched": [
+    "set9 cardiovascular research"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023946622",
+   "title": "Dermatology Medical Science Liaison — Dutch HCP Partner",
+   "company": "NLD - 9093 Takeda Nederland bv",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023946622?se=IkoGaVAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=5E514F590094E63765565287E8AEAB43F99C51A3",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pTakeda is seeking a Medical Science Liaison in Dermatology to partner with healthcare professionals across the Netherlands. This field-based role involves high-quality scientific exchange, generating insights, supporting evidence generation, and implementing Takeda's medical strategy to improve pat",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023874587",
+   "title": "Remote Vaccine Medical Science Liaison | Adult Immunisation",
+   "company": "1936 GlaxoSmithKline B.V.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023874587?se=IkoGaVAD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=f2c9a002&v=F31DA1FAA903890F8CFEC86E6CEE282E3141B8A5",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "pGSK is seeking a Medical Science Liaison – Vaccines for a field-based medical role focused on non-promotional scientific engagement with healthcare professionals and external experts. The role covers vaccines and adult immunisation, translating clinical evidence into balanced discussions and suppor",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6024010531",
+   "title": "MSCA-DN PhD Position: Functional micronutrient status in critically ill patients",
+   "company": "Amsterdam UMC",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6024010531?se=OmEMa1AD8hG9T98GgRMdPQ&utm_medium=api&utm_source=f2c9a002&v=C75590D63DF38A2CD3DCD74597D442BEA2101CF5",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "ph3OFFER DESCRIPTION /h3 pHave you obtained a medical degree and are you interested in critical care and clinical nutrition? Are you motivated to advance diagnostic approaches for accurately estimating individual metabolic demands in critically ill patients using innovative analytical methods? We in",
+   "matched": [
+    "PhD + cardio (NL)",
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023993155",
+   "title": "Scientific Editor, Cell Reports Medicine",
+   "company": "Elsevier B.V. Company",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023993155?se=JoYXbVAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=126E57D013AC1715B789B02E06A421DD0675328D",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "ph3Scientific Editor, Cell Reports Medicine /h3pWould you like to start your career in scientific journals publishing? Do you want to use your passion for science to help publish exciting research? We are seeking a talented and enthusiastic scientist, physician-scientist, or clinician to join the ed",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023991572",
+   "title": "AIOS Pathologie: Innovatie, Onderzoek & PhD-kansen",
+   "company": "University Medical Center Groningen",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023991572?se=JoYXbVAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=C203B8C50C0E31BFB2E1E7DFEFA6A2A553C53608",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pUniversitair Medisch Centrum Groningen zoekt een AIOS pathologie die gedurende vijf jaar fulltime leert diagnose stellen op cellen en weefsels. Je werkt met macroscopische en microscopische evaluatie en verdiept je in moleculaire diagnostiek; obducties en spoeddiagnostiek kunnen deel uitmaken van d",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023970470",
+   "title": "Medical Devices Auditor - Active, Software or Organics. Dutch speaking",
+   "company": "BSI",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023970470?se=JoYXbVAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=6F34C3DF7CC0B1AC0DD37AF608A2F75957B5BF7D",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pWe exist to create positive change for people and the planet. Join us and make a difference too! /ph3Medical Devices Auditor (internally known as Client Manager) - Active High Risk Software or Organics /h3h3Location: The Nethederlands- field-based, 70%-75% of travel required within EMEA /h3h3About ",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023952285",
+   "title": "Manufacturing Scientist",
+   "company": "Johnson & Johnson",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023952285?se=JoYXbVAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=04F1B5D2088A9A62F5DADB225CD9790F3CAB5FE1",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3Manufacturing Scientist – Technology Transfer (Drug Substance) /h3 /brh3Location: Leiden, The Netherlands - Hybrid working arrangements /h3 /brh3Duration: 12 months /h3 /brh3Hours: Full-time (40 hours) or part-time (32 hours) options available /h3 /brpImagine your next project helping bring life-c",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023950841",
+   "title": "Immunology Manufacturing Scientist — Scale Up Diagnostics",
+   "company": "Will Werk",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023950841?se=JoYXbVAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=78481137D7E894B8ECC078CD2B0A74069A4690DF",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "pWill Werk zoekt in Leiden een Word Scientist, Biotech Manufacturing (Immunologie) die de productie van diagnostische kits nauwkeurig en herhaalbaar maakt en voorbereidt op opschaling. Je bent de wetenschappelijke expert op de productievloer en verbindt RD, kwaliteit en productie om batches continu ",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "adzuna:6023930974",
+   "title": "Developer Pulse Programming Clinical MRI",
+   "company": "Philips",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6023930974?se=JoYXbVAD8hG9vJAimoYa7w&utm_medium=api&utm_source=f2c9a002&v=0D92D90F8C9624492E7946CFEBD99D60141DF47D",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "h3Job Title Developer Pulse Programming Clinical MRI Job Description /h3pAs a Pulse Programming Developer within the MR RD department, you will contribute to Magnetic Resonance Imaging (MRI) pulse sequence development, translating novel concepts into robust product solutions for clinical MR applicat",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-29"
+  },
   {
    "id": "adzuna:6022910930",
    "title": "Medical Advisor Rare Tumors",
@@ -1572,94 +2288,6 @@
     "set4 medical affairs"
    ],
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": "adzuna:6012042656",
-   "title": "Market Development Specialist, Cardiovascular Diagnostics & Services",
-   "company": "Medtronic",
-   "location": "Eindhoven, Noord-Brabant",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/details/6012042656?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-20",
-   "source": "Adzuna",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "adzuna:6010011385",
-   "title": "PhD in Computational modeling of cell signaling in cardiovascular regeneration",
-   "company": "Eindhoven University of Technology",
-   "location": "Eindhoven, Noord-Brabant",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/details/6010011385?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-18",
-   "source": "Adzuna",
-   "matched": [
-    "PhD + cardio (NL)",
-    "PhD + cell therapy (NL)"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "adzuna:6010011664",
-   "title": "PhD in Haptic perception in Teleoperation",
-   "company": "Eindhoven University of Technology",
-   "location": "Eindhoven, Noord-Brabant",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/details/6010011664?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-18",
-   "source": "Adzuna",
-   "matched": [
-    "PhD + cell therapy (NL)"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "adzuna:6010011629",
-   "title": "PhD in System Integration for Bidirectional Teleoperation",
-   "company": "Eindhoven University of Technology",
-   "location": "Eindhoven, Noord-Brabant",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/details/6010011629?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-18",
-   "source": "Adzuna",
-   "matched": [
-    "PhD + cell therapy (NL)"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "adzuna:6012042668",
-   "title": "Technical Product Owner (TPO) - Medical Information",
-   "company": "Cognizant",
-   "location": "Singapore",
-   "country": "SG",
-   "url": "https://www.adzuna.sg/details/6012042668?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-20",
-   "source": "Adzuna",
-   "matched": [
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "adzuna:6015367679",
-   "title": "Regional Medical Advisor Rx (m/w/d) Deutschland Dermatologie",
-   "company": "Michael Page",
-   "location": "Deutschland",
-   "country": "DE",
-   "url": "https://www.adzuna.de/details/6015367679?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-21",
-   "source": "Adzuna",
-   "snippet": "Intro Verantwortung für die medizinische Strategie und KOL-Betreuung Schnittstellenfunktion zwischen Medical Affairs, Market Access und Commercial Firmenprofil Für ein international tätiges Pharmaunternehmen suchen wir einen Regional Medical Advisor (m/w/d) Dermatologie Rx In dieser vielseitigen Med",
-   "matched": [
-    "extra: medical science liaison",
-    "set4 medical advisor",
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-21"
   }
  ]
 }
