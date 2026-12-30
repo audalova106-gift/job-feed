@@ -1,15 +1,228 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 47,
+ "new_today": 14,
  "raw_found_by_source": {
   "Chiesi careers": 54,
   "Recordati careers": 35,
-  "Novo Nordisk careers": 34,
-  "Adzuna": 221
+  "Novo Nordisk careers": 33,
+  "Adzuna": 295
  },
  "errors": [],
  "items": [
+  {
+   "id": "adzuna:6024683371",
+   "title": "Neurobiologo/a - Progetto di Ricerca 1",
+   "company": "Istituti Clinici Scientifici Maugeri",
+   "location": "Pavia, Provincia di Pavia",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6024683371?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "Neurobiologo/a - Progetto di ricerca 1: Data:19 feb 2026 Luogo: Pavia, IT, 27100 Società:ISTITUTI CLINICI SCIENTIFICI MAUGERI SpA ICS Maugeri, leader riconosciuto in ambito clinico e scientifico è presente sul territorio nazionale con 17 Istituti, 9 dei quali a Carattere Scientifico riconosciuti dal",
+   "matched": [
+    "it cellule staminali",
+    "set1 iPSC"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024686497",
+   "title": "Stage Medical Affairs (All Genders)",
+   "company": "Sanofi",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6024686497?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "Sanofi, azienda multinazionale farmaceutica, sta ricercando per la propria Business Unit Specialty Care, una figura da inserire in stage nella direzione medica Oncoematologia/ematologia. Stage - Medical Affairs Oncoematologia /Ematologia La risorsa sarà inserita all'interno del Dipartimento Medical ",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024686790",
+   "title": "Responsible Person for Pharmacovigilance",
+   "company": "ClinOpsHub s.r.l.",
+   "location": "Mesagne, Provincia di Brindisi",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6024686790?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "We are growing, grow with us! Are you looking for a dynamic company with daily new challenges and opportunities? Then, ClinOpsHub is your career opportunity. ClinOpsHub is one of the leading CRO in Southern Italy specialized in all aspects of drugs and medical devices approval and of the market deve",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024686749",
+   "title": "Scientific Researcher - R&d - Italy",
+   "company": "Recordati Group",
+   "location": "Aprilia, Provincia di Latina",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6024686749?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "Scientific Researcher - R&D -Italy With its beginnings in a family run pharmacy in Correggio, Italy in the 1920s, Recordati is now a global pharmaceutical force, listed on the Italian stock exchange, with over 4,300 employees. We are a group of like-minded, passionate individuals who go to extraordi",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024313371",
+   "title": "INGEGNERI PROGETTISTI MECCANICI R&D – Prov. Trento, Venezia, Bologna, Modena, Ancona, Roma, Napoli, Palermo",
+   "company": "Smartengineering",
+   "location": "Rovereto, Provincia di Trento",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6024313371?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "INGEGNERI PROGETTISTI MECCANICI R&D; – Prov. Trento, Venezia, Bologna, Modena, Ancona, Roma, Napoli, Palermo SMARTENGINEERING, azienda all’avanguardia nella progettazione, nel calcolo e nei servizi per l’ingegneria industriale, è alla ricerca di brillanti ingegneri neolaureati in INGEGNERIA MECCANIC",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024862759",
+   "title": "Field Scientist – Organoids & Stem Cell",
+   "company": "Bio-Techne Corp.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6024862759?se=toAe5BQE8hGOpeqPN_hSyg&utm_medium=api&utm_source=f2c9a002&v=EA5EDA0B252376996EB5616F6AD739D104F0331D",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "pNL - Remote /p pUnited Kingdom - Remote /p pDE - Remote /p pFull time /p pJR /p pbBy joining Bio-Techne, you’ll join a company with a powerful and positive purpose of enabling cutting-edge research in Life Sciences and Clinical Diagnostics. Bio-Techne, and all of its brands, provides tools for rese",
+   "matched": [
+    "set1 iPSC",
+    "set2/9 stem cell"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6023546313",
+   "title": "Biotechnologist as Trainee (m/f/d)",
+   "company": "KERRY GROUP PLC",
+   "location": "Zentrum, Leipzig",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6023546313?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "RD&A - Biopharma Application Science Key Programme Details Start date September 2027 Structure You will be hired on a permanent contract, beginning with a 2-year rotational programme. Throughout the programme, you will gain hands-on experience across different projects, develop your technical expert",
+   "matched": [
+    "set2 cell therapy + scientist"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024761810",
+   "title": "Medical Advisor D-A-CH (m/w/d) Ophthalmologie Remote",
+   "company": "Michael Page",
+   "location": "Deutschland",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6024761810?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "Intro Renommiertes internationales Healthare Unternehmen mit Ophthalmologieprodukten Zentrale Medical-Affairs-Rolle in Ophthalmologie mit DACH Verantwortung Firmenprofil Unser Mandant, ist ein etabliertes und renommiertes Unternehmen innerhalb eines international agierenden Healthcare-Konzerns. Mit ",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6023546309",
+   "title": "Physician as Medical Advisor (m/f/d)",
+   "company": "medac GmbH",
+   "location": "Wedel, Pinneberg (Kreis)",
+   "country": "DE",
+   "url": "https://www.adzuna.de/details/6023546309?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "About medac We are a strong community: with more than 2,000 employees worldwide, we are committed to improving human health. Our work is more than just a job. With a career at medac, you can make a real difference in the industry. Look into this job opportunity and become part of an exceptional work",
+   "matched": [
+    "set4 medical advisor"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6021990747",
+   "title": "Medical Science Liaison - France (Remote)",
+   "company": "Insulet Corporation",
+   "location": "Paris, Ile-de-France",
+   "country": "FR",
+   "url": "https://www.adzuna.fr/details/6021990747?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-26",
+   "source": "Adzuna",
+   "snippet": "Job Summary Looking for a role where your expertise matters? As a Medical Science Liaison for France at Insulet, you’ll contribute to transformative work, enjoy a flexible and inclusive culture, and make a real, daily difference for our global Podder community&xa;&xa; As a field-based Medical Scienc",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024582750",
+   "title": "Medical Communications and Content - Italy (Temporary 1 year)",
+   "company": "Pfizer",
+   "location": "Madrid",
+   "country": "ES",
+   "url": "https://www.adzuna.es/details/6024582750?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-29",
+   "source": "Adzuna",
+   "snippet": "Role Summary: International Medical Communications & Content (MCC) is part of the Medical and Scientific Communications (MSC) team within the Medical Evidence Development (MED) platform of the Global Chief Medical Office (CMO). The International MCC team drives local medical channel content strategy",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6023767084",
+   "title": "Scientist in Residence - Immunology & Oncology",
+   "company": "Gramian Consulting Group",
+   "location": "UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6023767084?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "About Gramian Gramian Consultancy is a boutique consultancy specializing in IT professional services and engineering tale solutions. With a strong background in software engineering and leadership, we help companies build high-performing teams by matching them with professionals who truly fit their ",
+   "matched": [
+    "set2 cell therapy + scientist"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6023674167",
+   "title": "Medical Affairs Specialist - Consumer Health M/W",
+   "company": "Excelya",
+   "location": "London, UK",
+   "country": "GB",
+   "url": "https://www.adzuna.co.uk/jobs/details/6023674167?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-28",
+   "source": "Adzuna",
+   "snippet": "Join Excelya, where Audacity, Care, and Energy define who we are and how we work. We believe in creating bold solutions and fostering an inclusive environment where collaboration and professional growth go hand in hand. We are seeking an experienced Medical Affairs Consultant – Consumer Health to su",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "adzuna:6024706760",
+   "title": "Research Assistant, Population and Global Health [LKCMedicine]",
+   "company": "Nanyang Technological University",
+   "location": "Singapore",
+   "country": "SG",
+   "url": "https://www.adzuna.sg/details/6024706760?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "The Lee Kong Chian School of Medicine (LKCMedicine) trains doctors who put patients at the centre of their exemplary care. The School, which offers both undergraduate and graduate programmes, is named after local philanthropist Tan Sri Dato Lee Kong Chian. Established in 2010 by Nanyang Technologica",
+   "matched": [
+    "set3 translational + cardio"
+   ],
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "adzuna:6023286631",
    "title": "Oncohematology Medical Affairs Scientific Partner — Italy",
@@ -2197,97 +2410,6 @@
     "set4 medical affairs"
    ],
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6016105747",
-   "title": "Sso Clinical Trial Associate (Cta)",
-   "company": "Novartis",
-   "location": "Milano, Provincia di Milano",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6016105747?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-21",
-   "source": "Adzuna",
-   "snippet": "100,000 That’s how many patients participate in our clinical trials at any given time. GCO (Global Clinical Operations) is Novartis’ powerhouse of Global Clinical Operations, redesigned to enable faster trial recruitment and enhanced trial delivery resulting in more timely access for patients to pot",
-   "matched": [
-    "set5 drug development"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "adzuna:6016105671",
-   "title": "Junior Scientist Dsp Lab",
-   "company": "EUROAPI",
-   "location": "Brindisi, Provincia di Brindisi",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6016105671?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-21",
-   "source": "Adzuna",
-   "snippet": "If you are you looking for a new growth experience, we are offering the opportunity to join the R&D team as junior scientist in DSP Lab in our Brindisi plant. Your activities You will focus on: - preparation of solution and suspension - micro and ultrafiltration studies - solvent extraction improvem",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "adzuna:6016106698",
-   "title": "Medical Science Liason Sud Italia",
-   "company": "GiGroup",
-   "location": "Napoli, Provincia di Napoli",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6016106698?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-21",
-   "source": "Adzuna",
-   "snippet": "Proponiamo un’opportunità come: Medical Science Liaison L’azienda nostra cliente è un’azienda farmaceutica internazionale specializzata nello sviluppo e nella commercializzazione di farmaci in area pediatrica ed infettivologica. Il profilo selezionato sarà inserito all’interno del Medical Team. Le a",
-   "matched": [
-    "extra: medical science liaison"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "adzuna:6016212257",
-   "title": "Trainee Innovation, Market Access & Medical (m/w/d)",
-   "company": "Schwabe Group",
-   "location": "Durlach, Karlsruhe",
-   "country": "DE",
-   "url": "https://www.adzuna.de/details/6016212257?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-21",
-   "source": "Adzuna",
-   "snippet": "Über Dr. Willmar Schwabe From Nature. For Health. Dr. Willmar Schwabe ist der weltweit führende Hersteller pflanzlicher Arzneimittel. Als Familienunternehmen mit über 150-jähriger Geschichte und weltweit rund 4.000 Mitarbeitenden stehen wir für Produkte von außergewöhnlich hoher Qualität. Um die Ges",
-   "matched": [
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "adzuna:6016178910",
-   "title": "Pharmaziepraktikant*in im Bereich Medical Affairs - Immuno-Respiratory für November 2027 - Inklusiver Job",
-   "company": "Sanofi",
-   "location": "Berlin, Deutschland",
-   "country": "DE",
-   "url": "https://www.adzuna.de/details/6016178910?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-21",
-   "source": "Adzuna",
-   "snippet": "Bist du bereit, deine Fähigkeiten zu erweitern und gleichzeitig die Zukunft des Gesundheitswesens mitzugestalten? Bei Sanofi kannst du lernen, Fragen stellen und deine Ideen zum Leben erwecken - alles mit der Unterstützung inspirierender Mentor*innen und kollaborativer Teams. Über Sanofi: Wir sind e",
-   "matched": [
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "adzuna:6016537454",
-   "title": "Medical Expert, Rescue Therapy & Infectious Diseases",
-   "company": "Mundipharma",
-   "location": "Schweiz",
-   "country": "CH",
-   "url": "https://www.adzuna.ch/details/6016537454?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-22",
-   "source": "Adzuna",
-   "snippet": "Medical Expert, Rescue Therapy & Infectious Diseases Location: Switzerland (Field-based) Department: Medical Job type: Permanent Reports to: LCM Medical Director Join us and make a difference when it matters most! At Mundipharma, we are deeply committed to improving patient outcomes and advancing he",
-   "matched": [
-    "set4 medical advisor",
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-22"
   }
  ]
 }
