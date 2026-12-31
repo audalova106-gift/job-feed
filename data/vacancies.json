@@ -1,15 +1,154 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 14,
+ "new_today": 9,
  "raw_found_by_source": {
   "Chiesi careers": 54,
-  "Recordati careers": 35,
-  "Novo Nordisk careers": 33,
-  "Adzuna": 295
+  "Recordati careers": 36,
+  "Novo Nordisk careers": 32,
+  "Adzuna": 42
  },
  "errors": [],
  "items": [
+  {
+   "id": "adzuna:6025839154",
+   "title": "Sr Msl Meta Plus Nf1 (Lazio, Abruzzo, Umbria, Sardegna)",
+   "company": "Alexion Pharmaceuticals,Inc.",
+   "location": "Basiglio, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6025839154?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "Location: Basiglio, Italy Job reference: R-244499 Date posted: 01/27/2026 Are you ready to elevate scientific engagement in rare disease and help shape standards of care for people living with NF1 across Central and Insular Italy? Do you thrive at the intersection of rigorous science, cross-function",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs",
+    "set5 R&D (pharma/biotech)",
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6025834170",
+   "title": "Account Scientific Advisor puglia Sud e Basilicata",
+   "company": "LEO Pharma A/S",
+   "location": "Taranto, Provincia di Taranto",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6025834170?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "Field of work:Sales, Marketing & Market Access Posting Date:20 Apr 2026 Application deadline: Location: Taranto 74121, Apulia, Italy Contract type: Permanent Job ID: 4456 Role DescriptionAre you passionate about science and building trusting relationships with healthcare professionals? Join LEO Phar",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6026024815",
+   "title": "Medical Monitor (Internal Medicine/Pulmonology)",
+   "company": "PSI CRO",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6026024815?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-31",
+   "source": "Adzuna",
+   "snippet": "Job Description PSI is seeking a Medical Monitor (Internal Medicine/Pulmonology ) to join our international Medical Monitoring team. In this role, you will provide medical oversight and expertise across global clinical trials, working closely with study sponsors, investigators, sites, project teams,",
+   "matched": [
+    "set4/7 medical monitor",
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6025838617",
+   "title": "Associate Clinical Trial Liaison",
+   "company": "ICON Plc",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6025838617?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "Associate Clinical Trial Liaison - Spain/Italy-Remote ICON plc is a world-leading healthcare intelligence and clinical research organization. We’re proud to foster an inclusive environment driving innovation and excellence, and we welcome you to join us on our mission to shape the future of clinical",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6025232493",
+   "title": "Therapeutic Medical Scientist - €70.500 - €94.000 A Year",
+   "company": "Cytokinetics",
+   "location": "Arzano, Provincia di Napoli",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6025232493?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "Seeking a Therapeutic Medical Scientist (MSL) for Cytokinetics in Italy to engage with KOLs and HCPs, execute medical strategy in cardiovascular disease, and support clinical development.",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6025836557",
+   "title": "Chemical Operational Excellence Specialist",
+   "company": "Recordati",
+   "location": "Aprilia, Provincia di Latina",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6025836557?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "Chemical Operational Excellence Specialist ID:2306 Date of Posting:Feb 11, 2026 Business Area:Project Management Job Type:Direct Employee On site / Remote / Hybrid:On Site Hub Office:Campoverde Aprilia, IT Territory: Full-Time or Part-Time:Full Time Seniority:Executive - With its beginnings in a fam",
+   "matched": [
+    "set5 R&D (pharma/biotech)"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6025842973",
+   "title": "Pharmacovigilance Associate",
+   "company": "Philogen",
+   "location": "Siena, Provincia di Siena",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6025842973?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "Location: Siena - Italy Department: Clinical Philogen S.p.A. is a biotechnology company whose mission is the development of biologic products for the imaging and therapy of life-threatening diseases, with a special focus on angiogenesis related disorders. Pharmacovigilance Associate Philogen S.p.A. ",
+   "matched": [
+    "medical manager (IT)"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6025850711",
+   "title": "Experienced Scientist MSAT",
+   "company": "Johnson & Johnson",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6025850711?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "adzuna:6025232114",
+   "title": "Experienced Scientist MSAT",
+   "company": "J&J Family of Companies",
+   "location": "Leiden, Zuid-Holland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/details/6025232114?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2026-12-30",
+   "source": "Adzuna",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2026-12-31"
+  },
   {
    "id": "adzuna:6024683371",
    "title": "Neurobiologo/a - Progetto di Ricerca 1",
@@ -2280,136 +2419,6 @@
     "set4 medical affairs"
    ],
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": "chiesi:1363457857",
-   "title": "Madrid Communication Trainee",
-   "company": "Chiesi",
-   "location": "",
-   "country": "",
-   "url": "https://careers.chiesi.com/job/Madrid-Communication-Trainee/1363457857/",
-   "posted": "",
-   "source": "Chiesi careers",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "recordati:1382090655",
-   "title": "Milano Clinical Pharmacology and Pharmacokinetics Specialist",
-   "company": "Recordati",
-   "location": "",
-   "country": "",
-   "url": "https://careers.recordati.com/job/Milano-Clinical-Pharmacology-and-Pharmacokinetics-Specialist/1382090655/",
-   "posted": "",
-   "source": "Recordati careers",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6017363794",
-   "title": "Msl Interventional Radiology (Italy Based)",
-   "company": "Guerbet",
-   "location": "Italia",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6017363794?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-22",
-   "source": "Adzuna",
-   "snippet": "We are a global leader in medical imaging, offering an extensive portfolio of pharmaceuticals, medical devices, digital and AI solutions, for diagnostic and interventional imaging. As a pioneer in the field of contrast products since the last 95 years ,we continuously innovate. We dedicate 10% of ou",
-   "matched": [
-    "extra: medical science liaison",
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6017362876",
-   "title": "Vp, Head Vaccine Clinical Sciences Maps",
-   "company": "GSK",
-   "location": "Siena, Provincia di Siena",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6017362876?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-22",
-   "source": "Adzuna",
-   "snippet": "Site Name: Belgium-Wavre, GSK HQ, Italy - Siena, USA - Maryland - Rockville Posted Date: Feb 16 2026 Business Introduction At GSK, we have bold ambitions for patients, aiming to positively impact the health of 2.5 billion people by the end of the decade. Our R&D focuses on discovering and delivering",
-   "matched": [
-    "set4 medical affairs",
-    "set5 R&D (pharma/biotech)",
-    "set5 clinical development"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6017089761",
-   "title": "Clinical Scientist",
-   "company": "Amolab",
-   "location": "Lecce, Provincia di Lecce",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6017089761?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-22",
-   "source": "Adzuna",
-   "snippet": "DESCRIZIONE Inserita nel comparto R&D, la figura ricercata si occuperà prevalentemente delle seguenti attività: Scrittura di articoli scientifici in inglese sui risultati degli studi clinici e sperimentali condotti con i dispositivi (o i prototipi) dell’azienda; preparazione e sottomissione di abstr",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6017089712",
-   "title": "Immunologist (R&D)",
-   "company": "React4Life",
-   "location": "Genova, Provincia di Genova",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6017089712?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-22",
-   "source": "Adzuna",
-   "snippet": "Immunologist – R &D Team Location: Genoa, Italy Department : R&D – Immunology Start date: By the end of 2026 We are looking for an Immunologist to join our R&D team in Genoa, Italy. We are a fast-growing biotech company working at the intersection of advanced in vitro models, Organ-on-Chip technolog",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6017089660",
-   "title": "Biologist / Biotechnologist — Biomedical Research",
-   "company": "FemtoRays",
-   "location": "Trento, Provincia di Trento",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6017089660?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-22",
-   "source": "Adzuna",
-   "snippet": "We're looking for a Biologist or Biotechnologist with a background in biomedical research to join our team working on photonic biosensors for in vitro diagnostics. Role details You will: Prepare and functionalize biosensor surfaces (nucleic acids, antibodies, polymers) Handle biological fluids (sali",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6017088222",
-   "title": "ASSOCIATE SCIENTIST",
-   "company": "Adecco Italia",
-   "location": "Siena, Provincia di Siena",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6017088222?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-22",
-   "source": "Adzuna",
-   "snippet": "For a Pharmaceutical company, we are looking for an ASSOCIATE SCIENTIST The associate Associate Scientist is expected to support the testing of scientific studies for vaccine technical programs as they progress from early development into Phase I/II, Phase III, technology transfer and process perfor",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "adzuna:6017707813",
-   "title": "Medical Affairs Intern – Digital, AI & Med Ed",
-   "company": "Santen",
-   "location": "Amsterdam, Noord-Holland",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/details/6017707813?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-23",
-   "source": "Adzuna",
-   "snippet": "Job Description Job Description Role purpose Support the development and execution of innovative digital, AI and medical education initiatives within Medical Affairs, gaining practical experience at the intersection of healthcare, technology, scientific education and data. The intern would work clos",
-   "matched": [
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-23"
   }
  ]
 }
