@@ -1,17 +1,354 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "attribution": "Jobs by Adzuna (https://www.adzuna.com). Also includes listings from company career sites.",
- "new_today": 16,
+ "new_today": 22,
  "raw_found_by_source": {
   "Chiesi careers": 53,
   "Recordati careers": 31,
-  "Novo Nordisk careers": 31,
-  "Adzuna": 171
+  "Novo Nordisk careers": 30,
+  "Adzuna": 309
  },
- "errors": [
-  "adzuna gb 'set9 cardiovascular research': 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/gb/search/1?app_id=f2c9a00"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "adzuna:6028506938",
+   "title": "Medical Science Liasion - Msl",
+   "company": "Sinclair",
+   "location": "Monza, Provincia di Monza e Brianza",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6028506938?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "Sinclair is Hiring! Join Our Team as Medical Science Liasion As part of our continued expansion in Southern Europe, we are seeking an experienced and entrepreneurial Medical Science Liaison (MSL) to strengthen scientific engagement with key opinion leaders (KOLs), support medical education initiativ",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028505340",
+   "title": "Clinical Site Associate",
+   "company": "ICON Plc",
+   "location": "Milano, Provincia di Milano",
+   "country": "IT",
+   "url": "https://www.adzuna.it/details/6028505340?utm_medium=api&utm_source=f2c9a002",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "Clinical Site Associate ICON plc is a world-leading healthcare intelligence and clinical research organization. We’re proud to foster an inclusive environment driving innovation and excellence, and we welcome you to join us on our mission to shape the future of clinical development We are currently ",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028893243",
+   "title": "Pharmacovigilance Scientist",
+   "company": "Prothya Biosolutions",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028893243?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=FF1E10E67AA7753D98DB8CBBDF7488C7C2F66877",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "About the job Prothya Biosolutions makes life-saving plasma medicines and is proud of it! Every day, Prothya colleagues are delighted to go the extra mile to improve the health of millions of patients worldwide. Are you looking for a position at a flexible, fast-growing company with an interesting h",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028869400",
+   "title": "Medical Advisor",
+   "company": "Talentmark",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028869400?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=19AF06F9DE78165C82DC389071633D9032E6705B",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "Voor een mid-sized, innovatief farmaceutisch bedrijf in de regio Amsterdam zoeken wij een Medical Advisor Oncology die wetenschappelijke expertise weet te verbinden met strategische impact. In deze veelzijdige rol draag je actief bij aan de introductie van nieuwe oncologische behandelingen en werk j",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028848978",
+   "title": "Medical Advisor Oncology Benelux",
+   "company": "Laboratoires Pierre Fabre",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028848978?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=8F4F6BA37FA7455FD739B01C8CF7E8D0962DB403",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "pAt Pierre Fabre, every innovation starts with a single ambition: improving the lives of patients. Guided by our values of innovation, excellence, patient focus and collaboration, we strive to bring meaningful healthcare solutions to patients and healthcare professionals. /p pAre you a scientificall",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028847553",
+   "title": "Oncology Medical Advisor, Benelux – Evidence & Engagement",
+   "company": "Laboratoires Pierre Fabre",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028847553?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=FF04645C32F827D26BE72358D9F8BEB2CAD31B23",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "pPierre Fabre seeks a Medical Advisor Benelux to lead medical strategy for Melanoma, CRC and OAB across Belgium, the Netherlands and Luxembourg. You will be the scientific expert and partner for healthcare professionals, researchers and internal stakeholders, helping launch, grow and lifecycle manag",
+   "matched": [
+    "set4 medical advisor",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028845653",
+   "title": "Expert Opportunity - Clinical Research Scientist ($100/hr, up to $2,000/week)",
+   "company": "Begun",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028845653?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=FE67B20B0A6188793BCBA86DB6BE3DBE61FD82FF",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "h3About This Opportunity /h3 pWe're working with a leading foundational AI lab to find experienced clinical research scientists who can help train their latest language model on professional document, spreadsheet, and slide deck tasks. /p h3About This Opportunity /h3 pWe're working with a leading fo",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028776441",
+   "title": "Chief Development Officer",
+   "company": "Sinclair",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028776441?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=036921F713986C1D59C02F261930CF7C7D624422",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "pbSinclair is Hiring! Join Our Team as Chief Development Officer. /b /p pbLocation: /bFlexible across Europe (Preferred: Netherlands, UK, Germany, Italy, Spain or France). /p h3Role Purpose /h3 pThe Chief Development Officer (CDO) is a member of the Executive Leadership Team and is responsible for l",
+   "matched": [
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028734040",
+   "title": "Regional Medical Science Liaison - Europe, Named Patient Programs",
+   "company": "Pharming Group",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028734040?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=9C840E6832AC15819673F00905D596BC7CBFD2E8",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "pbLocation: /bbr/Remote role based in bThe Netherlands, France, Italy, or Germany /b, with the ability to travel extensively across Europe (approximately 60% travel). /p h3Regional Medical Science Liaison - Europe, Named Patient Programs /h3 pbPurpose of the rol: /b /p pThe Regional Medical Science ",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028730831",
+   "title": "Qualified Person for Pharmacovigilance",
+   "company": "Ocugen",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028730831?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=A0247EEE970DB0B008FA2B4CC413788304AA9BD7",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "h3About Ocugen Netherlands B.V. /h3 pOcugen Netherlands B.V. is the European subsidiary of Ocugen, Inc., a U.S.-based biotechnology company focused on developing innovative gene and cell therapies and vaccines to improve patients’ lives. Our work includes advancing novel treatments for serious retin",
+   "matched": [
+    "PhD + cell therapy (NL)",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028726074",
+   "title": "Medical Science Liaison (MSL) Thirona",
+   "company": "NVvTG",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028726074?se=IB6y-24G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=96D5AEF8D407B832E35D31B78512D9EF2719419C",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "ppThirona is a fast-growing global company specializing in AI-assisted medical image analysis. Since its inception in 2014, we have grown from a science-based startup to a market leader in AI-powered analysis for pulmonary diseases. /ppWe work with pharmaceutical and med-tech companies, helping them",
+   "matched": [
+    "extra: medical science liaison",
+    "set4 medical affairs"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028728783",
+   "title": "Remote Infectious Disease Medical Advisor (HIV & Vaccination)",
+   "company": "Internisten",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028728783?se=eigK_m4G8hGhSrRqwogDtg&utm_medium=api&utm_source=f2c9a002&v=5073D02C884088E3F4BDC25A399C94F71E880E3B",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "pInternisten zoekt per medio januari 2027 een medisch adviseur, bij voorkeur een internist-infectioloog met hiv-expertise. In deze zelfstandige nevenfunctie ben je medisch-inhoudelijk aanspreekpunt voor casemanagers en draag je bij aan de kwaliteit en continuïteit van de dienstverlening. /ppJe advis",
+   "matched": [
+    "set4 medical advisor"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028719122",
+   "title": "Study Physician",
+   "company": "ProQR Therapeutics N.V.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028719122?se=4DInAm8G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=BCA058B55A21F99A507DF8DBB33FB7D66839D8A8",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "ppProQR Therapeutics is a NASDAQ-listed biotechnology company headquartered in Leiden, the Netherlands, with an office in Cambridge, Massachusetts, USA, developing innovative RNA-editing medicines through its proprietary Axiomer™ platform. Our mission is to edit RNA, treat disease and change lives b",
+   "matched": [
+    "set4/7 medical monitor",
+    "set5 drug development"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028868506",
+   "title": "Qualified Person - Clinical Manufacturing",
+   "company": "Morgan Prestwich - Global Biotech, MedTech & CDMO Recruitment",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028868506?se=tus2BG8G8hGRdehcR2n-aA&utm_medium=api&utm_source=f2c9a002&v=4288DF57502F94793F77BC6E32E4CA2687FCACFA",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "Senior Manager, Qualified Person (QP) – Clinical Manufacturing Location: Amsterdam, Netherlands Working model: Hybrid – two days per week in the Amsterdam office Function: Quality Assurance Industry: Biotechnology Level: Senior Manager The Company Our client is a clinical-stage biotechnology company",
+   "matched": [
+    "set5 clinical development"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028777286",
+   "title": "Application Scientist – 1 FTE",
+   "company": "QT Sense B.V.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028777286?se=hjeWBm8G8hGhSrRqwogDtg&utm_medium=api&utm_source=f2c9a002&v=48DBFB1506E8BA10C46F90EF6E86E7B5694EEDBB",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "ppJoin QT Sense as an Application Scientist and bridge cutting-edge quantum sensing technology with real-world research. Shape experiments, analyze data, present breakthroughs, and drive innovation, empowering science while advancing your career in a dynamic, collaborative environment. /p pQT Sense ",
+   "matched": [
+    "set5 drug development"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028845064",
+   "title": "Remote European Regional MSL — Named Patient Programs",
+   "company": "Pharming Group",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028845064?se=6D1hD28G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=FCFC79A813003467A640DB31C1EEACA39B3EC637",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "pPharming Group is seeking a Regional Medical Science Liaison (MSL) for Europe with a focus on Named Patient Programs (NPP). The role is field-based and requires substantial travel across Europe, engaging with KOLs, physicians and treatment centres to support NPP execution and access pathways. /ppTh",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028772957",
+   "title": "Medical Science Liaison - AI Imaging & Pulmonary Health",
+   "company": "NVvTG",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028772957?se=6D1hD28G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=B93611CBB05DEBEE3F6022647A937D32DC163AF3",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "pThirona invites applications for a Medical Science Liaison (MSL) focusing on strengthening our AI-based medical imaging platforms (LungQ). You will be a clinical and scientific link between Thirona and healthcare partners, communicating evidence and appropriate use while engaging clinicians, resear",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028725664",
+   "title": "Europe Regional MSL – Named Patient Programs",
+   "company": "Pharming Group",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028725664?se=6D1hD28G8hGNgcpXESgjaQ&utm_medium=api&utm_source=f2c9a002&v=3C8A0E512E3340E77839369EDF0FCC06FA292D3C",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "pPharming Group is seeking a Regional Medical Science Liaison to drive Named Patient Programs across Europe in a remote-capable role. The MSL will engage with KOLs and physicians, support NPP activities, and collaborate with Medical Affairs and Market Access, with approximately 60% travel. /ppThe id",
+   "matched": [
+    "extra: medical science liaison"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028747252",
+   "title": "Experienced Scientist MSAT",
+   "company": "Johnson & Johnson Co.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028747252?se=Jg9xE28G8hGRdehcR2n-aA&utm_medium=api&utm_source=f2c9a002&v=021744E1553AB34F03047312A53269A721673B48",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "pAt Johnson Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine ",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028743561",
+   "title": "Experienced Scientist MSAT",
+   "company": "7266-Janssen Biologics B.V. Legal Entity",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028743561?se=Jg9xE28G8hGRdehcR2n-aA&utm_medium=api&utm_source=f2c9a002&v=713C106E59BDD3A9DB9670359530B64CEB653FEF",
+   "posted": "2027-01-02",
+   "source": "Adzuna",
+   "snippet": "pAt Johnson Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and M",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028734660",
+   "title": "Quantitative Trader / Researcher - EMEA",
+   "company": "Tower Research Capital",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028734660?se=Jg9xE28G8hGRdehcR2n-aA&utm_medium=api&utm_source=f2c9a002&v=73A6CE6993F4457CA314DDDCAB881EAB492023E5",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "ppTower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25 year track record of innovation and a reputation for discovering unique market opportunities. /ppTower is home to s",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "adzuna:6028725406",
+   "title": "Phd: Learning Interactions In Collective Cell Migration",
+   "company": "ScholarLink Inc.",
+   "location": "Nederland",
+   "country": "NL",
+   "url": "https://www.adzuna.nl/land/ad/6028725406?se=Jg9xE28G8hGRdehcR2n-aA&utm_medium=api&utm_source=f2c9a002&v=5A9E08723A4405DC69F4611F616615D91251C99E",
+   "posted": "2027-01-01",
+   "source": "Adzuna",
+   "snippet": "h3About the Position /h3 pThe Broedersz group (Theoretical physics of life) has an opening for a four-year PhD student position on the non-equilibrium statistical physics of collective cell migration. /p h3Research Interests /h3 ul liConduct research on non-equilibrium statistical physics of collect",
+   "matched": [
+    "PhD + cell therapy (NL)"
+   ],
+   "first_seen": "2027-01-02"
+  },
   {
    "id": "adzuna:6026699657",
    "title": "Medical Affairs Support 5",
@@ -1858,160 +2195,6 @@
     "set9 cardiovascular research"
    ],
    "first_seen": "2026-12-26"
-  },
-  {
-   "id": "adzuna:6020111300",
-   "title": "Medical Scientist Cell Therapy (North-east Italy)",
-   "company": "Gilead Sciences",
-   "location": "Padova, Provincia di Padova",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6020111300?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "For Current Kite Pharma Employees and Contractors: Please log onto your Internal Career Site At Kite we believe every employee deserves a great leader. As a people leader now or in the future, we expect that you will model and create an environment of inclusion, be intentionally focused on the hirin",
-   "matched": [
-    "set2 cell therapy + scientist",
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020107382",
-   "title": "Medical Scientific Liaison - Cardiovascular Diseases",
-   "company": "MSD",
-   "location": "Roma, Provincia di Roma",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6020107382?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "Our Medical Affairs team advances patient care by engaging in scientific exchange with external medical experts and industry leaders, ensuring the scientific value of our cardiovascular, thrombosis, and dyslipidemia products is understood. We connect, communicate, and train internal employees to ens",
-   "matched": [
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020103924",
-   "title": "Medical Science Liaison - Nord & Centro Italia",
-   "company": "Theras",
-   "location": "Genova, Provincia di Genova",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6020103924?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "Il ruolo di Medical Science Liaison (MSL) riveste un'importanza fondamentale nel contesto della nostra azienda, specializzata distribuzione e nella produzione e di dispositivi biomedicali. Il/La MSL, sotto la guida della Medical Affairs Manager e a supporto dei due membri del team, agisce come inter",
-   "matched": [
-    "extra: medical science liaison",
-    "set4 medical affairs"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020103785",
-   "title": "R&d and Pipeline Long Term Planning Specialist",
-   "company": "Chiesi Farmaceutici",
-   "location": "Parma, Provincia di Parma",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6020103785?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "Date:2 Apr 2026 Department:Global R&D Strategy, Portfolio and Digital Develop Business Area:Accounting/Finance & Control Job Type:Direct Employee Contract Type:Permanent Location:Parma, IT _About us_ - Chiesi is an international research-focused biopharmaceutical group with 90 years’ experience, ope",
-   "matched": [
-    "set5 R&D (pharma/biotech)",
-    "set5 clinical development"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020111264",
-   "title": "Clinical Trial Coordinator - Client-dedicated",
-   "company": "Thermo Fisher Scientific",
-   "location": "Milano, Provincia di Milano",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6020111264?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "At Thermo Fisher Scientific, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life - enabling our customers to make the world healthier, cleaner and safer. We provide our teams with the resources needed to achieve individu",
-   "matched": [
-    "set5 drug development"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020107745",
-   "title": "Pharmacovigilance Support",
-   "company": "Viatris",
-   "location": "Milano, Provincia di Milano",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6020107745?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "VIATRIS ITALIA S.R.L. At VIATRIS, we see healthcare not as it is but as it should be. We act courageously and are uniquely positioned to be a source of stability in a world of evolving healthcare needs. Viatris empowers people worldwide to live healthier at every stage of life. We do so via: Access ",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020105832",
-   "title": "Beauty Assistant Per Farmacia Part Time Negrar di Valpolicella (Vr)",
-   "company": "Dr. Max Italia S.R.L.",
-   "location": "Italia",
-   "country": "IT",
-   "url": "https://www.adzuna.it/details/6020105832?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "Siamo la seconda catena di farmacie presente in Europa in 9 Nazioni, con oltre 3.000 farmacie e più di 20.000 dipendenti. In Italia siamo presenti in 9 Regioni, con oltre 210 farmacie e 1.300 dipendenti. Ci impegniamo a coltivare le relazioni con i nostri clienti, partner e collaboratori e ad invest",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6019865617",
-   "title": "PhD-candidate in Translational Prostate Cancer Biology",
-   "company": "Maastro",
-   "location": "Nederland",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/land/ad/6019865617?se=ViGFHycA8hGO744zrd1vfA&utm_medium=api&utm_source=f2c9a002&v=6430BBDDF1ADC7E13359F064B231A9A5C16D87ED",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "Are you passionate about cancer research and curious about how prostate cancer cells and their microenvironment adapt to treatment? Come and join us to combine hands-on laboratory research with patient-derived material and clinical data in translational research. As a team, we are eager to supervise",
-   "matched": [
-    "PhD + cell therapy (NL)",
-    "set2 extracellular vesicles + scientist"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020122677",
-   "title": "R&D Scientist II, Analytical Development",
-   "company": "Thermo Fisher Scientific",
-   "location": "Nederland",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/details/6020122677?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "Work Schedule Flex Shifts 40 hrs/wk Environmental Conditions Adherence to all Good Manufacturing Practices (GMP) Safety Standards Job Description ROLE SUMMARY The Scientist II, Analytical Development is an experienced analytical scientist responsible for leading analytical workstreams within pharmac",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "adzuna:6020119942",
-   "title": "Scientist – Cancer Biology & Functional Assay Development",
-   "company": "Eindhoven University of Technology",
-   "location": "Eindhoven, Noord-Brabant",
-   "country": "NL",
-   "url": "https://www.adzuna.nl/details/6020119942?utm_medium=api&utm_source=f2c9a002",
-   "posted": "2026-12-24",
-   "source": "Adzuna",
-   "snippet": "Departments, Department of Mechanical Engineering Introduction Would you like to develop cancer cell assays that could help advance personalized medicine? Join our multidisciplinary team at TU/e to develop and validate low-input cancer drug-response and immuno-oncology assays on an innovative lab-on",
-   "matched": [
-    "set5 R&D (pharma/biotech)"
-   ],
-   "first_seen": "2026-12-25"
   }
  ]
 }
